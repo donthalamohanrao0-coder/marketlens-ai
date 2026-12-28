@@ -1,0 +1,455 @@
+{
+  "schemaVersion": "1.0",
+  "reportId": "demo-novadesk",
+  "agentName": "business-analyst",
+  "businessName": "NovaDesk",
+  "website": "https://novadesk.example.com/",
+  "researchDate": "2026-12-01T09:00:00.000Z",
+  "status": "completed",
+  "sources": [
+    {
+      "id": "BA-S1",
+      "title": "NovaDesk homepage",
+      "url": "https://novadesk.example.com/",
+      "publisher": "novadesk.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "official website (fictional)",
+      "summary": "Positions NovaDesk as a shared inbox and help desk for small B2B software teams."
+    },
+    {
+      "id": "BA-S2",
+      "title": "About NovaDesk",
+      "url": "https://novadesk.example.com/about",
+      "publisher": "novadesk.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "official website (fictional)",
+      "summary": "Describes a remote team founded to replace shared email inboxes."
+    },
+    {
+      "id": "BA-S3",
+      "title": "Product overview",
+      "url": "https://novadesk.example.com/product",
+      "publisher": "novadesk.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "official website (fictional)",
+      "summary": "Lists shared inbox, knowledge base, chat widget and reporting."
+    },
+    {
+      "id": "BA-S4",
+      "title": "Customer reviews of NovaDesk",
+      "url": "https://reviews.example.org/novadesk",
+      "publisher": "reviews.example.org",
+      "accessDate": "2026-12-01",
+      "sourceType": "review site (fictional)",
+      "summary": "Reviewers praise fast setup and mention thin reporting and few integrations."
+    }
+  ],
+  "findings": [
+    {
+      "id": "BA-F1",
+      "title": "Product suite is focused",
+      "description": "Four core modules: shared inbox, knowledge base, chat widget and reports.",
+      "classification": "Verified fact",
+      "confidence": "High",
+      "sourceIds": [
+        "BA-S3"
+      ]
+    },
+    {
+      "id": "BA-F2",
+      "title": "Setup speed is a recurring praise point",
+      "description": "Reviewers repeatedly mention being live within a day.",
+      "classification": "Verified fact",
+      "confidence": "Medium",
+      "sourceIds": [
+        "BA-S4"
+      ]
+    },
+    {
+      "id": "BA-F3",
+      "title": "Integrations limit larger teams",
+      "description": "A narrow integration list is likely to slow adoption beyond about 25 agents.",
+      "classification": "Analytical inference",
+      "confidence": "Medium",
+      "sourceIds": [
+        "BA-S4"
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "BA-R1",
+      "title": "Publish a 'live in one day' onboarding promise",
+      "description": "Turn the setup advantage into a clear, provable promise.",
+      "rationale": "The fastest-setup strength is not used in sales messaging.",
+      "problem": "The fastest-setup strength is not used in sales messaging.",
+      "category": "sales",
+      "priority": "High",
+      "impact": "High",
+      "effort": "Low",
+      "steps": [
+        "Document the setup checklist",
+        "Add the promise to homepage and demo script",
+        "Track time to first reply"
+      ],
+      "owner": "Head of Sales",
+      "horizon": 30,
+      "successMeasure": "Median time from signup to first customer reply",
+      "dependencies": [],
+      "sourceIds": [
+        "BA-S4"
+      ]
+    },
+    {
+      "id": "BA-R2",
+      "title": "Ship the three most requested integrations",
+      "description": "Prioritise CRM, chat and issue-tracker connectors.",
+      "rationale": "Missing integrations block mid-market teams.",
+      "problem": "Missing integrations block mid-market teams.",
+      "category": "product",
+      "priority": "High",
+      "impact": "High",
+      "effort": "High",
+      "steps": [
+        "Interview lost deals",
+        "Rank integrations",
+        "Release the first connector"
+      ],
+      "owner": "Product Lead",
+      "horizon": 90,
+      "successMeasure": "Win rate on 25+ seat opportunities",
+      "dependencies": [],
+      "sourceIds": [
+        "BA-S4"
+      ]
+    },
+    {
+      "id": "BA-R3",
+      "title": "Automate tier-one answers from the knowledge base",
+      "description": "Offer an AI assistant that drafts replies from published help articles with human approval.",
+      "rationale": "Small support teams repeat the same answers.",
+      "problem": "Small support teams repeat the same answers.",
+      "category": "ai_automation",
+      "priority": "Medium",
+      "impact": "High",
+      "effort": "Medium",
+      "steps": [
+        "Audit top 30 questions",
+        "Draft-only pilot",
+        "Measure accepted drafts"
+      ],
+      "owner": "Support Lead",
+      "horizon": 60,
+      "successMeasure": "Share of drafts sent without edits",
+      "dependencies": [],
+      "sourceIds": [
+        "BA-S3"
+      ]
+    },
+    {
+      "id": "BA-R4",
+      "title": "Introduce a customer health review",
+      "description": "Monthly review of usage and ticket signals per account.",
+      "rationale": "Churn risk is noticed late.",
+      "problem": "Churn risk is noticed late.",
+      "category": "operations",
+      "priority": "Medium",
+      "impact": "Medium",
+      "effort": "Low",
+      "steps": [
+        "Define three health signals",
+        "Assign account owners",
+        "Run monthly review"
+      ],
+      "owner": "Customer Success",
+      "horizon": 60,
+      "successMeasure": "Logo retention",
+      "dependencies": [],
+      "sourceIds": []
+    }
+  ],
+  "limitations": [
+    "Demo report — fictional sample data. Nothing here was researched.",
+    "No financial data is modelled."
+  ],
+  "data": {
+    "overview": {
+      "summary": "NovaDesk is a fictional help desk for small B2B software teams that have outgrown a shared email inbox. It sells per-seat subscriptions with a free tier.",
+      "category": "Customer support software",
+      "industry": "B2B SaaS",
+      "background": "Remote team; founded to replace shared inboxes.",
+      "geography": "Primarily North America, sells online",
+      "businessModel": "Product-led B2B SaaS with sales assist for larger accounts",
+      "revenueModel": "Per-user subscription, monthly or annual",
+      "customerAcquisitionModel": "Self-serve signup, content and review sites"
+    },
+    "offerings": [
+      {
+        "name": "Shared inbox",
+        "description": "Assign, tag and resolve customer email together.",
+        "type": "product",
+        "sourceIds": [
+          "BA-S3"
+        ]
+      },
+      {
+        "name": "Knowledge base",
+        "description": "Public help centre with search.",
+        "type": "product",
+        "sourceIds": [
+          "BA-S3"
+        ]
+      },
+      {
+        "name": "Chat widget",
+        "description": "Website chat that creates tickets.",
+        "type": "product",
+        "sourceIds": [
+          "BA-S3"
+        ]
+      },
+      {
+        "name": "Guided migration",
+        "description": "Assisted import from email or another help desk.",
+        "type": "service",
+        "sourceIds": [
+          "BA-S3"
+        ]
+      }
+    ],
+    "canvas": {
+      "keyPartners": [
+        "Cloud hosting provider",
+        "CRM vendors",
+        "Implementation freelancers"
+      ],
+      "keyActivities": [
+        "Product development",
+        "Onboarding",
+        "Content marketing"
+      ],
+      "keyResources": [
+        "Engineering team",
+        "Help desk platform",
+        "Customer conversation data"
+      ],
+      "valuePropositions": [
+        "Help desk live in a day",
+        "Simple enough for a whole company to use"
+      ],
+      "customerRelationships": [
+        "Self-serve",
+        "Email support",
+        "Success manager for large accounts"
+      ],
+      "channels": [
+        "Website",
+        "Review sites",
+        "Search",
+        "Partner referrals"
+      ],
+      "customerSegments": [
+        "Seed to Series B SaaS teams",
+        "Agencies running client support"
+      ],
+      "costStructure": [
+        "Salaries",
+        "Hosting",
+        "Acquisition"
+      ],
+      "revenueStreams": [
+        "Seat subscriptions",
+        "Enterprise contracts"
+      ]
+    },
+    "valueProposition": "A shared support inbox that a small team can set up in a day and actually keep using.",
+    "uniqueSellingPoints": [
+      "One-day setup",
+      "Unlimited help centre articles on paid plans"
+    ],
+    "differentiators": [
+      "Deliberately small feature set",
+      "Flat onboarding effort"
+    ],
+    "targetCustomers": {
+      "primary": [
+        "B2B SaaS teams of 3 to 25 support users"
+      ],
+      "secondary": [
+        "Agencies",
+        "Internal IT helpdesks at small firms"
+      ]
+    },
+    "personas": [
+      {
+        "name": "Priya",
+        "role": "Support lead",
+        "description": "Runs a four-person team inside a 30-person software company.",
+        "goals": [
+          "Faster first reply",
+          "Clear ownership"
+        ],
+        "painPoints": [
+          "Duplicate replies",
+          "No visibility into backlog"
+        ]
+      },
+      {
+        "name": "Marcus",
+        "role": "Founder",
+        "description": "Still answers tickets himself and wants to delegate.",
+        "goals": [
+          "Hand off support safely"
+        ],
+        "painPoints": [
+          "Context lives in his inbox",
+          "Tools feel heavy"
+        ]
+      }
+    ],
+    "painPoints": [
+      "Two people answer the same email",
+      "No record of past conversations",
+      "Repeated questions",
+      "Reporting is manual"
+    ],
+    "journey": [
+      {
+        "stage": "Awareness",
+        "customerAction": "Searches for shared inbox alternatives",
+        "touchpoints": [
+          "Blog",
+          "Review sites"
+        ],
+        "friction": "Little comparison content"
+      },
+      {
+        "stage": "Evaluation",
+        "customerAction": "Reads pricing and starts trial",
+        "touchpoints": [
+          "Pricing page",
+          "Product tour"
+        ],
+        "friction": "Plan differences are hard to scan"
+      },
+      {
+        "stage": "Onboarding",
+        "customerAction": "Connects mailbox and invites team",
+        "touchpoints": [
+          "Setup wizard"
+        ],
+        "friction": null
+      },
+      {
+        "stage": "Expansion",
+        "customerAction": "Adds seats and chat",
+        "touchpoints": [
+          "In-app prompts"
+        ],
+        "friction": "Missing integrations"
+      }
+    ],
+    "swot": {
+      "strengths": [
+        {
+          "title": "Fast setup",
+          "explanation": "Teams report going live within a day.",
+          "implication": "A strong wedge against heavier suites.",
+          "classification": "Verified fact",
+          "sourceIds": [
+            "BA-S4"
+          ]
+        },
+        {
+          "title": "Focused product",
+          "explanation": "Four modules that work together.",
+          "implication": "Lower training cost for buyers.",
+          "classification": "Verified fact",
+          "sourceIds": [
+            "BA-S3"
+          ]
+        }
+      ],
+      "weaknesses": [
+        {
+          "title": "Few integrations",
+          "explanation": "Reviewers ask for more connectors.",
+          "implication": "Deals stall with larger teams.",
+          "classification": "Verified fact",
+          "sourceIds": [
+            "BA-S4"
+          ]
+        },
+        {
+          "title": "Basic reporting",
+          "explanation": "Reports cover volume but not quality.",
+          "implication": "Managers cannot prove team value.",
+          "classification": "Verified fact",
+          "sourceIds": [
+            "BA-S4"
+          ]
+        }
+      ],
+      "opportunities": [
+        {
+          "title": "AI-assisted drafting",
+          "explanation": "Help centre content can power reply drafts.",
+          "implication": "Higher tier with clear value.",
+          "classification": "Analytical inference",
+          "sourceIds": []
+        },
+        {
+          "title": "Agency channel",
+          "explanation": "Agencies manage support for many clients.",
+          "implication": "One sale can become several accounts.",
+          "classification": "Analytical inference",
+          "sourceIds": []
+        }
+      ],
+      "threats": [
+        {
+          "title": "Suite consolidation",
+          "explanation": "Larger platforms bundle help desks.",
+          "implication": "Price pressure in mid-market.",
+          "classification": "Analytical inference",
+          "sourceIds": []
+        },
+        {
+          "title": "AI-first entrants",
+          "explanation": "New tools lead with automation.",
+          "implication": "Buyer expectations are rising.",
+          "classification": "Analytical inference",
+          "sourceIds": []
+        }
+      ]
+    },
+    "operationalImprovements": [
+      {
+        "title": "Tag reasons for lost deals",
+        "description": "Capture why evaluations end so the roadmap follows evidence.",
+        "sourceIds": []
+      },
+      {
+        "title": "Automate trial follow-ups",
+        "description": "Trigger help based on the setup step where a trial stalls.",
+        "sourceIds": []
+      }
+    ],
+    "keyInsights": [
+      {
+        "title": "Speed is the strongest asset",
+        "description": "Setup speed is praised by users but barely used in marketing.",
+        "sourceIds": [
+          "BA-S4"
+        ]
+      },
+      {
+        "title": "Ceiling is integrations",
+        "description": "Growth beyond small teams depends on connectors.",
+        "sourceIds": [
+          "BA-S4"
+        ]
+      }
+    ]
+  }
+}

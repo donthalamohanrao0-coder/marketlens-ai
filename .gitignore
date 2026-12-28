@@ -1,0 +1,11 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+research/reports/*
+!research/reports/.gitkeep
+research/requests/
+research/progress/
+test-results/
+.env*
+.e2e-data/

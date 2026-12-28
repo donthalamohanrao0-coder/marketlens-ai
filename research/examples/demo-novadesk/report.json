@@ -1,0 +1,3147 @@
+{
+  "reportId": "demo-novadesk",
+  "isDemo": true,
+  "generatedAt": "2026-12-01T09:00:00.000Z",
+  "status": "completed",
+  "input": {
+    "reportId": "demo-novadesk",
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "url": "https://novadesk.example.com/",
+    "businessName": "NovaDesk",
+    "market": "United States",
+    "industry": "B2B SaaS customer support",
+    "objective": "Complete business analysis",
+    "context": "Demo report with fictional sample data."
+  },
+  "businessName": "NovaDesk",
+  "website": "https://novadesk.example.com/",
+  "researchDate": "2026-12-01T09:00:00.000Z",
+  "coverage": {
+    "completed": [
+      "business-analyst",
+      "competitor-researcher",
+      "seo-analyst",
+      "marketing-strategist",
+      "pricing-analyst"
+    ],
+    "missing": [],
+    "total": 5
+  },
+  "sources": [
+    {
+      "id": "BA-S1",
+      "title": "NovaDesk homepage",
+      "url": "https://novadesk.example.com/",
+      "publisher": "novadesk.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "official website (fictional)",
+      "summary": "Positions NovaDesk as a shared inbox and help desk for small B2B software teams.",
+      "agents": [
+        "business-analyst",
+        "seo-analyst",
+        "marketing-strategist"
+      ],
+      "aliases": [
+        "SEO-S1",
+        "MS-S1"
+      ]
+    },
+    {
+      "id": "BA-S2",
+      "title": "About NovaDesk",
+      "url": "https://novadesk.example.com/about",
+      "publisher": "novadesk.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "official website (fictional)",
+      "summary": "Describes a remote team founded to replace shared email inboxes.",
+      "agents": [
+        "business-analyst"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "BA-S3",
+      "title": "Product overview",
+      "url": "https://novadesk.example.com/product",
+      "publisher": "novadesk.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "official website (fictional)",
+      "summary": "Lists shared inbox, knowledge base, chat widget and reporting.",
+      "agents": [
+        "business-analyst"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "BA-S4",
+      "title": "Customer reviews of NovaDesk",
+      "url": "https://reviews.example.org/novadesk",
+      "publisher": "reviews.example.org",
+      "accessDate": "2026-12-01",
+      "sourceType": "review site (fictional)",
+      "summary": "Reviewers praise fast setup and mention thin reporting and few integrations.",
+      "agents": [
+        "business-analyst"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "CR-S1",
+      "title": "HelpHarbor website",
+      "url": "https://helpharbor.example.com/",
+      "publisher": "helpharbor.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "official website (fictional)",
+      "summary": "Fictional product and pricing information for HelpHarbor.",
+      "agents": [
+        "competitor-researcher"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "CR-S2",
+      "title": "TicketLoom website",
+      "url": "https://ticketloom.example.com/",
+      "publisher": "ticketloom.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "official website (fictional)",
+      "summary": "Fictional product and pricing information for TicketLoom.",
+      "agents": [
+        "competitor-researcher"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "CR-S3",
+      "title": "ReplyNest website",
+      "url": "https://replynest.example.com/",
+      "publisher": "replynest.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "official website (fictional)",
+      "summary": "Fictional product and pricing information for ReplyNest.",
+      "agents": [
+        "competitor-researcher"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "CR-S4",
+      "title": "ChatAnchor website",
+      "url": "https://chatanchor.example.com/",
+      "publisher": "chatanchor.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "official website (fictional)",
+      "summary": "Fictional product and pricing information for ChatAnchor.",
+      "agents": [
+        "competitor-researcher"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "CR-S5",
+      "title": "InboxOrchard website",
+      "url": "https://inboxorchard.example.com/",
+      "publisher": "inboxorchard.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "official website (fictional)",
+      "summary": "Fictional product and pricing information for InboxOrchard.",
+      "agents": [
+        "competitor-researcher"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "SEO-S2",
+      "title": "NovaDesk blog",
+      "url": "https://novadesk.example.com/blog",
+      "publisher": "novadesk.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "official website (fictional)",
+      "summary": "Blog index with a handful of older posts.",
+      "agents": [
+        "seo-analyst",
+        "marketing-strategist"
+      ],
+      "aliases": [
+        "MS-S2"
+      ]
+    },
+    {
+      "id": "PA-S1",
+      "title": "NovaDesk pricing",
+      "url": "https://novadesk.example.com/pricing",
+      "publisher": "novadesk.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "pricing page (fictional)",
+      "summary": "Free, Starter, Growth and Enterprise tiers.",
+      "agents": [
+        "pricing-analyst"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "PA-S2",
+      "title": "helpharbor pricing",
+      "url": "https://helpharbor.example.com/pricing",
+      "publisher": "helpharbor.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "pricing page (fictional)",
+      "summary": "Fictional sample pricing.",
+      "agents": [
+        "pricing-analyst"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "PA-S3",
+      "title": "ticketloom pricing",
+      "url": "https://ticketloom.example.com/pricing",
+      "publisher": "ticketloom.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "pricing page (fictional)",
+      "summary": "Fictional sample pricing.",
+      "agents": [
+        "pricing-analyst"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "PA-S4",
+      "title": "replynest pricing",
+      "url": "https://replynest.example.com/pricing",
+      "publisher": "replynest.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "pricing page (fictional)",
+      "summary": "Fictional sample pricing.",
+      "agents": [
+        "pricing-analyst"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "PA-S5",
+      "title": "chatanchor pricing",
+      "url": "https://chatanchor.example.com/pricing",
+      "publisher": "chatanchor.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "pricing page (fictional)",
+      "summary": "Fictional sample pricing.",
+      "agents": [
+        "pricing-analyst"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "PA-S6",
+      "title": "inboxorchard pricing",
+      "url": "https://inboxorchard.example.com/pricing",
+      "publisher": "inboxorchard.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "pricing page (fictional)",
+      "summary": "Fictional sample pricing.",
+      "agents": [
+        "pricing-analyst"
+      ],
+      "aliases": []
+    }
+  ],
+  "findings": [
+    {
+      "id": "BA-F1",
+      "title": "Product suite is focused",
+      "description": "Four core modules: shared inbox, knowledge base, chat widget and reports.",
+      "classification": "Verified fact",
+      "confidence": "High",
+      "sourceIds": [
+        "BA-S3"
+      ],
+      "agent": "business-analyst"
+    },
+    {
+      "id": "BA-F2",
+      "title": "Setup speed is a recurring praise point",
+      "description": "Reviewers repeatedly mention being live within a day.",
+      "classification": "Verified fact",
+      "confidence": "Medium",
+      "sourceIds": [
+        "BA-S4"
+      ],
+      "agent": "business-analyst"
+    },
+    {
+      "id": "BA-F3",
+      "title": "Integrations limit larger teams",
+      "description": "A narrow integration list is likely to slow adoption beyond about 25 agents.",
+      "classification": "Analytical inference",
+      "confidence": "Medium",
+      "sourceIds": [
+        "BA-S4"
+      ],
+      "agent": "business-analyst"
+    },
+    {
+      "id": "CR-F1",
+      "title": "Rivals lead with AI",
+      "description": "Three of five sample competitors advertise AI reply drafting.",
+      "classification": "Verified fact",
+      "confidence": "High",
+      "sourceIds": [
+        "CR-S1",
+        "CR-S2",
+        "CR-S4"
+      ],
+      "agent": "competitor-researcher"
+    },
+    {
+      "id": "CR-F2",
+      "title": "Simplicity is underclaimed",
+      "description": "No sample competitor makes a time-to-setup promise.",
+      "classification": "Analytical inference",
+      "confidence": "Medium",
+      "sourceIds": [
+        "CR-S1",
+        "CR-S3"
+      ],
+      "agent": "competitor-researcher"
+    },
+    {
+      "id": "SEO-F1",
+      "title": "Homepage title is brand only",
+      "description": "The title does not describe the product category.",
+      "classification": "Verified fact",
+      "confidence": "High",
+      "sourceIds": [
+        "BA-S1"
+      ],
+      "agent": "seo-analyst"
+    },
+    {
+      "id": "SEO-F2",
+      "title": "Blog cadence has stalled",
+      "description": "The blog shows few posts and no comparison content.",
+      "classification": "Verified fact",
+      "confidence": "High",
+      "sourceIds": [
+        "SEO-S2"
+      ],
+      "agent": "seo-analyst"
+    },
+    {
+      "id": "MS-F1",
+      "title": "Messaging is generic",
+      "description": "'Support made simple' does not distinguish from rivals.",
+      "classification": "Analytical inference",
+      "confidence": "Medium",
+      "sourceIds": [
+        "BA-S1"
+      ],
+      "agent": "marketing-strategist"
+    },
+    {
+      "id": "MS-F2",
+      "title": "No email capture on the blog",
+      "description": "Readers have no next step besides a trial.",
+      "classification": "Verified fact",
+      "confidence": "High",
+      "sourceIds": [
+        "SEO-S2"
+      ],
+      "agent": "marketing-strategist"
+    },
+    {
+      "id": "PA-F1",
+      "title": "Annual billing gives a discount",
+      "description": "Starter is $19 billed annually or $24 monthly.",
+      "classification": "Verified fact",
+      "confidence": "High",
+      "sourceIds": [
+        "PA-S1"
+      ],
+      "agent": "pricing-analyst"
+    },
+    {
+      "id": "PA-F2",
+      "title": "Enterprise is quote-only",
+      "description": "No public Enterprise price.",
+      "classification": "Verified fact",
+      "confidence": "High",
+      "sourceIds": [
+        "PA-S1"
+      ],
+      "agent": "pricing-analyst"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "BA-R1",
+      "title": "Publish a 'live in one day' onboarding promise",
+      "description": "Turn the setup advantage into a clear, provable promise.",
+      "rationale": "The fastest-setup strength is not used in sales messaging.",
+      "problem": "The fastest-setup strength is not used in sales messaging.",
+      "category": "sales",
+      "priority": "High",
+      "impact": "High",
+      "effort": "Low",
+      "steps": [
+        "Document the setup checklist",
+        "Add the promise to homepage and demo script",
+        "Track time to first reply"
+      ],
+      "owner": "Head of Sales",
+      "horizon": 30,
+      "successMeasure": "Median time from signup to first customer reply",
+      "dependencies": [],
+      "sourceIds": [
+        "BA-S4"
+      ],
+      "agent": "business-analyst"
+    },
+    {
+      "id": "BA-R2",
+      "title": "Ship the three most requested integrations",
+      "description": "Prioritise CRM, chat and issue-tracker connectors.",
+      "rationale": "Missing integrations block mid-market teams.",
+      "problem": "Missing integrations block mid-market teams.",
+      "category": "product",
+      "priority": "High",
+      "impact": "High",
+      "effort": "High",
+      "steps": [
+        "Interview lost deals",
+        "Rank integrations",
+        "Release the first connector"
+      ],
+      "owner": "Product Lead",
+      "horizon": 90,
+      "successMeasure": "Win rate on 25+ seat opportunities",
+      "dependencies": [],
+      "sourceIds": [
+        "BA-S4"
+      ],
+      "agent": "business-analyst"
+    },
+    {
+      "id": "BA-R3",
+      "title": "Automate tier-one answers from the knowledge base",
+      "description": "Offer an AI assistant that drafts replies from published help articles with human approval.",
+      "rationale": "Small support teams repeat the same answers.",
+      "problem": "Small support teams repeat the same answers.",
+      "category": "ai_automation",
+      "priority": "Medium",
+      "impact": "High",
+      "effort": "Medium",
+      "steps": [
+        "Audit top 30 questions",
+        "Draft-only pilot",
+        "Measure accepted drafts"
+      ],
+      "owner": "Support Lead",
+      "horizon": 60,
+      "successMeasure": "Share of drafts sent without edits",
+      "dependencies": [],
+      "sourceIds": [
+        "BA-S3"
+      ],
+      "agent": "business-analyst"
+    },
+    {
+      "id": "BA-R4",
+      "title": "Introduce a customer health review",
+      "description": "Monthly review of usage and ticket signals per account.",
+      "rationale": "Churn risk is noticed late.",
+      "problem": "Churn risk is noticed late.",
+      "category": "operations",
+      "priority": "Medium",
+      "impact": "Medium",
+      "effort": "Low",
+      "steps": [
+        "Define three health signals",
+        "Assign account owners",
+        "Run monthly review"
+      ],
+      "owner": "Customer Success",
+      "horizon": 60,
+      "successMeasure": "Logo retention",
+      "dependencies": [],
+      "sourceIds": [],
+      "agent": "business-analyst"
+    },
+    {
+      "id": "CR-R1",
+      "title": "Publish honest comparison pages",
+      "description": "Create comparison pages for the three direct rivals.",
+      "rationale": "Buyers comparing tools find no NovaDesk point of view.",
+      "problem": "Buyers comparing tools find no NovaDesk point of view.",
+      "category": "marketing",
+      "priority": "High",
+      "impact": "High",
+      "effort": "Medium",
+      "steps": [
+        "Collect public facts",
+        "Write side-by-side pages",
+        "Review quarterly"
+      ],
+      "owner": "Content Marketer",
+      "horizon": 30,
+      "successMeasure": "Trial signups from comparison pages",
+      "dependencies": [],
+      "sourceIds": [
+        "CR-S1",
+        "CR-S2",
+        "CR-S3"
+      ],
+      "agent": "competitor-researcher"
+    },
+    {
+      "id": "CR-R2",
+      "title": "Own the agency segment",
+      "description": "Offer multi-client workspaces and partner terms.",
+      "rationale": "Agencies are poorly served by per-inbox limits.",
+      "problem": "Agencies are poorly served by per-inbox limits.",
+      "category": "sales",
+      "priority": "Medium",
+      "impact": "Medium",
+      "effort": "Medium",
+      "steps": [
+        "Interview five agencies",
+        "Define workspace model",
+        "Launch partner page"
+      ],
+      "owner": "Partnerships",
+      "horizon": 90,
+      "successMeasure": "Active agency partners",
+      "dependencies": [],
+      "sourceIds": [],
+      "agent": "competitor-researcher"
+    },
+    {
+      "id": "SEO-R1",
+      "title": "Rewrite homepage title and description",
+      "description": "Use category language in title, description and H1.",
+      "rationale": "Search snippets do not say what NovaDesk does.",
+      "problem": "Search snippets do not say what NovaDesk does.",
+      "category": "website",
+      "priority": "High",
+      "impact": "Medium",
+      "effort": "Low",
+      "steps": [
+        "Draft variants",
+        "Publish",
+        "Review in search console after four weeks"
+      ],
+      "owner": "Marketing Lead",
+      "horizon": 30,
+      "successMeasure": "Homepage click-through rate",
+      "dependencies": [],
+      "sourceIds": [
+        "BA-S1"
+      ],
+      "agent": "seo-analyst"
+    },
+    {
+      "id": "SEO-R2",
+      "title": "Build a shared-inbox content cluster",
+      "description": "One pillar guide plus supporting articles.",
+      "rationale": "No content answers evaluation-stage searches.",
+      "problem": "No content answers evaluation-stage searches.",
+      "category": "marketing",
+      "priority": "Medium",
+      "impact": "High",
+      "effort": "Medium",
+      "steps": [
+        "Outline cluster",
+        "Publish pillar",
+        "Add internal links"
+      ],
+      "owner": "Content Marketer",
+      "horizon": 60,
+      "successMeasure": "Organic trial signups",
+      "dependencies": [
+        "SEO-R1"
+      ],
+      "sourceIds": [
+        "SEO-S2"
+      ],
+      "agent": "seo-analyst"
+    },
+    {
+      "id": "MS-R1",
+      "title": "Add a lead magnet and nurture sequence",
+      "description": "Offer a support inbox checklist with a five-email sequence.",
+      "rationale": "Visitors who are not ready to trial are lost.",
+      "problem": "Visitors who are not ready to trial are lost.",
+      "category": "marketing",
+      "priority": "High",
+      "impact": "Medium",
+      "effort": "Low",
+      "steps": [
+        "Write checklist",
+        "Add form",
+        "Automate sequence"
+      ],
+      "owner": "Marketing Lead",
+      "horizon": 30,
+      "successMeasure": "Email signups per week",
+      "dependencies": [],
+      "sourceIds": [
+        "SEO-S2"
+      ],
+      "agent": "marketing-strategist"
+    },
+    {
+      "id": "MS-R2",
+      "title": "Launch a customer referral programme",
+      "description": "Give account credit to both sides.",
+      "rationale": "Happy customers have no reason to refer.",
+      "problem": "Happy customers have no reason to refer.",
+      "category": "marketing",
+      "priority": "Low",
+      "impact": "Medium",
+      "effort": "Medium",
+      "steps": [
+        "Define reward",
+        "Add in-app prompt"
+      ],
+      "owner": "Growth Lead",
+      "horizon": 90,
+      "successMeasure": "Referred trials",
+      "dependencies": [],
+      "sourceIds": [],
+      "agent": "marketing-strategist"
+    },
+    {
+      "id": "MS-R3",
+      "title": "Qualify inbound demo requests automatically",
+      "description": "Score form answers and route large accounts to sales.",
+      "rationale": "Founders spend time on poor-fit leads.",
+      "problem": "Founders spend time on poor-fit leads.",
+      "category": "ai_automation",
+      "priority": "Medium",
+      "impact": "Medium",
+      "effort": "Low",
+      "steps": [
+        "Define fit rules",
+        "Connect form to CRM",
+        "Review weekly"
+      ],
+      "owner": "Revenue Operations",
+      "horizon": 60,
+      "successMeasure": "Time to first sales reply",
+      "dependencies": [],
+      "sourceIds": [],
+      "agent": "marketing-strategist"
+    },
+    {
+      "id": "PA-R1",
+      "title": "Make plan differences scannable",
+      "description": "Add a comparison table and a recommended plan.",
+      "rationale": "Buyers cannot quickly see what Growth adds.",
+      "problem": "Buyers cannot quickly see what Growth adds.",
+      "category": "pricing",
+      "priority": "High",
+      "impact": "Medium",
+      "effort": "Low",
+      "steps": [
+        "List differences",
+        "Design table",
+        "Add FAQ"
+      ],
+      "owner": "Product Marketing",
+      "horizon": 30,
+      "successMeasure": "Pricing page to trial rate",
+      "dependencies": [],
+      "sourceIds": [
+        "PA-S1"
+      ],
+      "agent": "pricing-analyst"
+    },
+    {
+      "id": "PA-R2",
+      "title": "Test an AI drafting add-on",
+      "description": "Offer drafting as a per-user add-on.",
+      "rationale": "No route to earn more from heavy users.",
+      "problem": "No route to earn more from heavy users.",
+      "category": "pricing",
+      "priority": "Medium",
+      "impact": "High",
+      "effort": "Medium",
+      "steps": [
+        "Survey customers",
+        "Pilot with ten accounts",
+        "Set price from results"
+      ],
+      "owner": "Founder",
+      "horizon": 90,
+      "successMeasure": "Add-on attach rate",
+      "dependencies": [
+        "BA-R3"
+      ],
+      "sourceIds": [
+        "PA-S1",
+        "PA-S2"
+      ],
+      "agent": "pricing-analyst"
+    }
+  ],
+  "limitations": [
+    {
+      "agent": "business-analyst",
+      "text": "Demo report — fictional sample data. Nothing here was researched."
+    },
+    {
+      "agent": "business-analyst",
+      "text": "No financial data is modelled."
+    },
+    {
+      "agent": "competitor-researcher",
+      "text": "Demo report — fictional sample data. Nothing here was researched."
+    },
+    {
+      "agent": "competitor-researcher",
+      "text": "Market share, revenue and traffic are intentionally not estimated."
+    },
+    {
+      "agent": "seo-analyst",
+      "text": "Demo report — fictional sample data. Nothing here was researched."
+    },
+    {
+      "agent": "seo-analyst",
+      "text": "No rankings, traffic, backlinks or performance scores are reported."
+    },
+    {
+      "agent": "marketing-strategist",
+      "text": "Demo report — fictional sample data. Nothing here was researched."
+    },
+    {
+      "agent": "marketing-strategist",
+      "text": "No ad spend, conversion rate or acquisition cost is assumed."
+    },
+    {
+      "agent": "pricing-analyst",
+      "text": "Demo report — fictional sample data. Nothing here was researched."
+    },
+    {
+      "agent": "pricing-analyst",
+      "text": "All prices are invented for demonstration."
+    },
+    {
+      "agent": "director",
+      "text": "This is a fictional demonstration report."
+    }
+  ],
+  "agents": {
+    "business-analyst": {
+      "schemaVersion": "1.0",
+      "reportId": "demo-novadesk",
+      "agentName": "business-analyst",
+      "businessName": "NovaDesk",
+      "website": "https://novadesk.example.com/",
+      "researchDate": "2026-12-01T09:00:00.000Z",
+      "status": "completed",
+      "sources": [
+        {
+          "id": "BA-S1",
+          "title": "NovaDesk homepage",
+          "url": "https://novadesk.example.com/",
+          "publisher": "novadesk.example.com",
+          "accessDate": "2026-12-01",
+          "sourceType": "official website (fictional)",
+          "summary": "Positions NovaDesk as a shared inbox and help desk for small B2B software teams."
+        },
+        {
+          "id": "BA-S2",
+          "title": "About NovaDesk",
+          "url": "https://novadesk.example.com/about",
+          "publisher": "novadesk.example.com",
+          "accessDate": "2026-12-01",
+          "sourceType": "official website (fictional)",
+          "summary": "Describes a remote team founded to replace shared email inboxes."
+        },
+        {
+          "id": "BA-S3",
+          "title": "Product overview",
+          "url": "https://novadesk.example.com/product",
+          "publisher": "novadesk.example.com",
+          "accessDate": "2026-12-01",
+          "sourceType": "official website (fictional)",
+          "summary": "Lists shared inbox, knowledge base, chat widget and reporting."
+        },
+        {
+          "id": "BA-S4",
+          "title": "Customer reviews of NovaDesk",
+          "url": "https://reviews.example.org/novadesk",
+          "publisher": "reviews.example.org",
+          "accessDate": "2026-12-01",
+          "sourceType": "review site (fictional)",
+          "summary": "Reviewers praise fast setup and mention thin reporting and few integrations."
+        }
+      ],
+      "findings": [
+        {
+          "id": "BA-F1",
+          "title": "Product suite is focused",
+          "description": "Four core modules: shared inbox, knowledge base, chat widget and reports.",
+          "classification": "Verified fact",
+          "confidence": "High",
+          "sourceIds": [
+            "BA-S3"
+          ]
+        },
+        {
+          "id": "BA-F2",
+          "title": "Setup speed is a recurring praise point",
+          "description": "Reviewers repeatedly mention being live within a day.",
+          "classification": "Verified fact",
+          "confidence": "Medium",
+          "sourceIds": [
+            "BA-S4"
+          ]
+        },
+        {
+          "id": "BA-F3",
+          "title": "Integrations limit larger teams",
+          "description": "A narrow integration list is likely to slow adoption beyond about 25 agents.",
+          "classification": "Analytical inference",
+          "confidence": "Medium",
+          "sourceIds": [
+            "BA-S4"
+          ]
+        }
+      ],
+      "recommendations": [
+        {
+          "id": "BA-R1",
+          "title": "Publish a 'live in one day' onboarding promise",
+          "description": "Turn the setup advantage into a clear, provable promise.",
+          "rationale": "The fastest-setup strength is not used in sales messaging.",
+          "problem": "The fastest-setup strength is not used in sales messaging.",
+          "category": "sales",
+          "priority": "High",
+          "impact": "High",
+          "effort": "Low",
+          "steps": [
+            "Document the setup checklist",
+            "Add the promise to homepage and demo script",
+            "Track time to first reply"
+          ],
+          "owner": "Head of Sales",
+          "horizon": 30,
+          "successMeasure": "Median time from signup to first customer reply",
+          "dependencies": [],
+          "sourceIds": [
+            "BA-S4"
+          ]
+        },
+        {
+          "id": "BA-R2",
+          "title": "Ship the three most requested integrations",
+          "description": "Prioritise CRM, chat and issue-tracker connectors.",
+          "rationale": "Missing integrations block mid-market teams.",
+          "problem": "Missing integrations block mid-market teams.",
+          "category": "product",
+          "priority": "High",
+          "impact": "High",
+          "effort": "High",
+          "steps": [
+            "Interview lost deals",
+            "Rank integrations",
+            "Release the first connector"
+          ],
+          "owner": "Product Lead",
+          "horizon": 90,
+          "successMeasure": "Win rate on 25+ seat opportunities",
+          "dependencies": [],
+          "sourceIds": [
+            "BA-S4"
+          ]
+        },
+        {
+          "id": "BA-R3",
+          "title": "Automate tier-one answers from the knowledge base",
+          "description": "Offer an AI assistant that drafts replies from published help articles with human approval.",
+          "rationale": "Small support teams repeat the same answers.",
+          "problem": "Small support teams repeat the same answers.",
+          "category": "ai_automation",
+          "priority": "Medium",
+          "impact": "High",
+          "effort": "Medium",
+          "steps": [
+            "Audit top 30 questions",
+            "Draft-only pilot",
+            "Measure accepted drafts"
+          ],
+          "owner": "Support Lead",
+          "horizon": 60,
+          "successMeasure": "Share of drafts sent without edits",
+          "dependencies": [],
+          "sourceIds": [
+            "BA-S3"
+          ]
+        },
+        {
+          "id": "BA-R4",
+          "title": "Introduce a customer health review",
+          "description": "Monthly review of usage and ticket signals per account.",
+          "rationale": "Churn risk is noticed late.",
+          "problem": "Churn risk is noticed late.",
+          "category": "operations",
+          "priority": "Medium",
+          "impact": "Medium",
+          "effort": "Low",
+          "steps": [
+            "Define three health signals",
+            "Assign account owners",
+            "Run monthly review"
+          ],
+          "owner": "Customer Success",
+          "horizon": 60,
+          "successMeasure": "Logo retention",
+          "dependencies": [],
+          "sourceIds": []
+        }
+      ],
+      "limitations": [
+        "Demo report — fictional sample data. Nothing here was researched.",
+        "No financial data is modelled."
+      ],
+      "data": {
+        "overview": {
+          "summary": "NovaDesk is a fictional help desk for small B2B software teams that have outgrown a shared email inbox. It sells per-seat subscriptions with a free tier.",
+          "category": "Customer support software",
+          "industry": "B2B SaaS",
+          "background": "Remote team; founded to replace shared inboxes.",
+          "geography": "Primarily North America, sells online",
+          "businessModel": "Product-led B2B SaaS with sales assist for larger accounts",
+          "revenueModel": "Per-user subscription, monthly or annual",
+          "customerAcquisitionModel": "Self-serve signup, content and review sites"
+        },
+        "offerings": [
+          {
+            "name": "Shared inbox",
+            "description": "Assign, tag and resolve customer email together.",
+            "type": "product",
+            "sourceIds": [
+              "BA-S3"
+            ]
+          },
+          {
+            "name": "Knowledge base",
+            "description": "Public help centre with search.",
+            "type": "product",
+            "sourceIds": [
+              "BA-S3"
+            ]
+          },
+          {
+            "name": "Chat widget",
+            "description": "Website chat that creates tickets.",
+            "type": "product",
+            "sourceIds": [
+              "BA-S3"
+            ]
+          },
+          {
+            "name": "Guided migration",
+            "description": "Assisted import from email or another help desk.",
+            "type": "service",
+            "sourceIds": [
+              "BA-S3"
+            ]
+          }
+        ],
+        "canvas": {
+          "keyPartners": [
+            "Cloud hosting provider",
+            "CRM vendors",
+            "Implementation freelancers"
+          ],
+          "keyActivities": [
+            "Product development",
+            "Onboarding",
+            "Content marketing"
+          ],
+          "keyResources": [
+            "Engineering team",
+            "Help desk platform",
+            "Customer conversation data"
+          ],
+          "valuePropositions": [
+            "Help desk live in a day",
+            "Simple enough for a whole company to use"
+          ],
+          "customerRelationships": [
+            "Self-serve",
+            "Email support",
+            "Success manager for large accounts"
+          ],
+          "channels": [
+            "Website",
+            "Review sites",
+            "Search",
+            "Partner referrals"
+          ],
+          "customerSegments": [
+            "Seed to Series B SaaS teams",
+            "Agencies running client support"
+          ],
+          "costStructure": [
+            "Salaries",
+            "Hosting",
+            "Acquisition"
+          ],
+          "revenueStreams": [
+            "Seat subscriptions",
+            "Enterprise contracts"
+          ]
+        },
+        "valueProposition": "A shared support inbox that a small team can set up in a day and actually keep using.",
+        "uniqueSellingPoints": [
+          "One-day setup",
+          "Unlimited help centre articles on paid plans"
+        ],
+        "differentiators": [
+          "Deliberately small feature set",
+          "Flat onboarding effort"
+        ],
+        "targetCustomers": {
+          "primary": [
+            "B2B SaaS teams of 3 to 25 support users"
+          ],
+          "secondary": [
+            "Agencies",
+            "Internal IT helpdesks at small firms"
+          ]
+        },
+        "personas": [
+          {
+            "name": "Priya",
+            "role": "Support lead",
+            "description": "Runs a four-person team inside a 30-person software company.",
+            "goals": [
+              "Faster first reply",
+              "Clear ownership"
+            ],
+            "painPoints": [
+              "Duplicate replies",
+              "No visibility into backlog"
+            ]
+          },
+          {
+            "name": "Marcus",
+            "role": "Founder",
+            "description": "Still answers tickets himself and wants to delegate.",
+            "goals": [
+              "Hand off support safely"
+            ],
+            "painPoints": [
+              "Context lives in his inbox",
+              "Tools feel heavy"
+            ]
+          }
+        ],
+        "painPoints": [
+          "Two people answer the same email",
+          "No record of past conversations",
+          "Repeated questions",
+          "Reporting is manual"
+        ],
+        "journey": [
+          {
+            "stage": "Awareness",
+            "customerAction": "Searches for shared inbox alternatives",
+            "touchpoints": [
+              "Blog",
+              "Review sites"
+            ],
+            "friction": "Little comparison content"
+          },
+          {
+            "stage": "Evaluation",
+            "customerAction": "Reads pricing and starts trial",
+            "touchpoints": [
+              "Pricing page",
+              "Product tour"
+            ],
+            "friction": "Plan differences are hard to scan"
+          },
+          {
+            "stage": "Onboarding",
+            "customerAction": "Connects mailbox and invites team",
+            "touchpoints": [
+              "Setup wizard"
+            ],
+            "friction": null
+          },
+          {
+            "stage": "Expansion",
+            "customerAction": "Adds seats and chat",
+            "touchpoints": [
+              "In-app prompts"
+            ],
+            "friction": "Missing integrations"
+          }
+        ],
+        "swot": {
+          "strengths": [
+            {
+              "title": "Fast setup",
+              "explanation": "Teams report going live within a day.",
+              "implication": "A strong wedge against heavier suites.",
+              "classification": "Verified fact",
+              "sourceIds": [
+                "BA-S4"
+              ]
+            },
+            {
+              "title": "Focused product",
+              "explanation": "Four modules that work together.",
+              "implication": "Lower training cost for buyers.",
+              "classification": "Verified fact",
+              "sourceIds": [
+                "BA-S3"
+              ]
+            }
+          ],
+          "weaknesses": [
+            {
+              "title": "Few integrations",
+              "explanation": "Reviewers ask for more connectors.",
+              "implication": "Deals stall with larger teams.",
+              "classification": "Verified fact",
+              "sourceIds": [
+                "BA-S4"
+              ]
+            },
+            {
+              "title": "Basic reporting",
+              "explanation": "Reports cover volume but not quality.",
+              "implication": "Managers cannot prove team value.",
+              "classification": "Verified fact",
+              "sourceIds": [
+                "BA-S4"
+              ]
+            }
+          ],
+          "opportunities": [
+            {
+              "title": "AI-assisted drafting",
+              "explanation": "Help centre content can power reply drafts.",
+              "implication": "Higher tier with clear value.",
+              "classification": "Analytical inference",
+              "sourceIds": []
+            },
+            {
+              "title": "Agency channel",
+              "explanation": "Agencies manage support for many clients.",
+              "implication": "One sale can become several accounts.",
+              "classification": "Analytical inference",
+              "sourceIds": []
+            }
+          ],
+          "threats": [
+            {
+              "title": "Suite consolidation",
+              "explanation": "Larger platforms bundle help desks.",
+              "implication": "Price pressure in mid-market.",
+              "classification": "Analytical inference",
+              "sourceIds": []
+            },
+            {
+              "title": "AI-first entrants",
+              "explanation": "New tools lead with automation.",
+              "implication": "Buyer expectations are rising.",
+              "classification": "Analytical inference",
+              "sourceIds": []
+            }
+          ]
+        },
+        "operationalImprovements": [
+          {
+            "title": "Tag reasons for lost deals",
+            "description": "Capture why evaluations end so the roadmap follows evidence.",
+            "sourceIds": []
+          },
+          {
+            "title": "Automate trial follow-ups",
+            "description": "Trigger help based on the setup step where a trial stalls.",
+            "sourceIds": []
+          }
+        ],
+        "keyInsights": [
+          {
+            "title": "Speed is the strongest asset",
+            "description": "Setup speed is praised by users but barely used in marketing.",
+            "sourceIds": [
+              "BA-S4"
+            ]
+          },
+          {
+            "title": "Ceiling is integrations",
+            "description": "Growth beyond small teams depends on connectors.",
+            "sourceIds": [
+              "BA-S4"
+            ]
+          }
+        ]
+      }
+    },
+    "competitor-researcher": {
+      "schemaVersion": "1.0",
+      "reportId": "demo-novadesk",
+      "agentName": "competitor-researcher",
+      "businessName": "NovaDesk",
+      "website": "https://novadesk.example.com/",
+      "researchDate": "2026-12-01T09:00:00.000Z",
+      "status": "completed",
+      "sources": [
+        {
+          "id": "CR-S1",
+          "title": "HelpHarbor website",
+          "url": "https://helpharbor.example.com/",
+          "publisher": "helpharbor.example.com",
+          "accessDate": "2026-12-01",
+          "sourceType": "official website (fictional)",
+          "summary": "Fictional product and pricing information for HelpHarbor."
+        },
+        {
+          "id": "CR-S2",
+          "title": "TicketLoom website",
+          "url": "https://ticketloom.example.com/",
+          "publisher": "ticketloom.example.com",
+          "accessDate": "2026-12-01",
+          "sourceType": "official website (fictional)",
+          "summary": "Fictional product and pricing information for TicketLoom."
+        },
+        {
+          "id": "CR-S3",
+          "title": "ReplyNest website",
+          "url": "https://replynest.example.com/",
+          "publisher": "replynest.example.com",
+          "accessDate": "2026-12-01",
+          "sourceType": "official website (fictional)",
+          "summary": "Fictional product and pricing information for ReplyNest."
+        },
+        {
+          "id": "CR-S4",
+          "title": "ChatAnchor website",
+          "url": "https://chatanchor.example.com/",
+          "publisher": "chatanchor.example.com",
+          "accessDate": "2026-12-01",
+          "sourceType": "official website (fictional)",
+          "summary": "Fictional product and pricing information for ChatAnchor."
+        },
+        {
+          "id": "CR-S5",
+          "title": "InboxOrchard website",
+          "url": "https://inboxorchard.example.com/",
+          "publisher": "inboxorchard.example.com",
+          "accessDate": "2026-12-01",
+          "sourceType": "official website (fictional)",
+          "summary": "Fictional product and pricing information for InboxOrchard."
+        }
+      ],
+      "findings": [
+        {
+          "id": "CR-F1",
+          "title": "Rivals lead with AI",
+          "description": "Three of five sample competitors advertise AI reply drafting.",
+          "classification": "Verified fact",
+          "confidence": "High",
+          "sourceIds": [
+            "CR-S1",
+            "CR-S2",
+            "CR-S4"
+          ]
+        },
+        {
+          "id": "CR-F2",
+          "title": "Simplicity is underclaimed",
+          "description": "No sample competitor makes a time-to-setup promise.",
+          "classification": "Analytical inference",
+          "confidence": "Medium",
+          "sourceIds": [
+            "CR-S1",
+            "CR-S3"
+          ]
+        }
+      ],
+      "recommendations": [
+        {
+          "id": "CR-R1",
+          "title": "Publish honest comparison pages",
+          "description": "Create comparison pages for the three direct rivals.",
+          "rationale": "Buyers comparing tools find no NovaDesk point of view.",
+          "problem": "Buyers comparing tools find no NovaDesk point of view.",
+          "category": "marketing",
+          "priority": "High",
+          "impact": "High",
+          "effort": "Medium",
+          "steps": [
+            "Collect public facts",
+            "Write side-by-side pages",
+            "Review quarterly"
+          ],
+          "owner": "Content Marketer",
+          "horizon": 30,
+          "successMeasure": "Trial signups from comparison pages",
+          "dependencies": [],
+          "sourceIds": [
+            "CR-S1",
+            "CR-S2",
+            "CR-S3"
+          ]
+        },
+        {
+          "id": "CR-R2",
+          "title": "Own the agency segment",
+          "description": "Offer multi-client workspaces and partner terms.",
+          "rationale": "Agencies are poorly served by per-inbox limits.",
+          "problem": "Agencies are poorly served by per-inbox limits.",
+          "category": "sales",
+          "priority": "Medium",
+          "impact": "Medium",
+          "effort": "Medium",
+          "steps": [
+            "Interview five agencies",
+            "Define workspace model",
+            "Launch partner page"
+          ],
+          "owner": "Partnerships",
+          "horizon": 90,
+          "successMeasure": "Active agency partners",
+          "dependencies": [],
+          "sourceIds": []
+        }
+      ],
+      "limitations": [
+        "Demo report — fictional sample data. Nothing here was researched.",
+        "Market share, revenue and traffic are intentionally not estimated."
+      ],
+      "data": {
+        "competitors": [
+          {
+            "name": "HelpHarbor",
+            "website": "https://helpharbor.example.com/",
+            "type": "direct",
+            "description": "Broad help desk for growing support teams.",
+            "targetCustomers": "Small and mid-size service teams",
+            "coreOffering": "Ticketing suite",
+            "keyFeatures": [
+              "Ticketing",
+              "Automation",
+              "AI drafts"
+            ],
+            "pricingSummary": "From $29 per user per month, billed annually",
+            "positioning": "Broad help desk for growing support teams.",
+            "differentiators": [
+              "Deep automation"
+            ],
+            "strengths": [
+              "Deep automation",
+              "Many integrations"
+            ],
+            "weaknesses": [
+              "Longer setup",
+              "Busy interface"
+            ],
+            "customerFeedback": [],
+            "sourceIds": [
+              "CR-S1"
+            ]
+          },
+          {
+            "name": "TicketLoom",
+            "website": "https://ticketloom.example.com/",
+            "type": "direct",
+            "description": "Workflow-heavy ticketing for operations teams.",
+            "targetCustomers": "Small and mid-size service teams",
+            "coreOffering": "Ticketing and workflows",
+            "keyFeatures": [
+              "Workflows",
+              "SLA rules",
+              "Reporting"
+            ],
+            "pricingSummary": "From $39 per user per month, billed annually",
+            "positioning": "Workflow-heavy ticketing for operations teams.",
+            "differentiators": [
+              "Strong reporting"
+            ],
+            "strengths": [
+              "Strong reporting"
+            ],
+            "weaknesses": [
+              "Higher entry price"
+            ],
+            "customerFeedback": [],
+            "sourceIds": [
+              "CR-S2"
+            ]
+          },
+          {
+            "name": "ReplyNest",
+            "website": "https://replynest.example.com/",
+            "type": "direct",
+            "description": "Lightweight shared inbox.",
+            "targetCustomers": "Small and mid-size service teams",
+            "coreOffering": "Shared inbox",
+            "keyFeatures": [
+              "Shared inbox",
+              "Tags"
+            ],
+            "pricingSummary": "From $15 per user per month, billed annually",
+            "positioning": "Lightweight shared inbox.",
+            "differentiators": [
+              "Low price"
+            ],
+            "strengths": [
+              "Low price",
+              "Very simple"
+            ],
+            "weaknesses": [
+              "No knowledge base"
+            ],
+            "customerFeedback": [],
+            "sourceIds": [
+              "CR-S3"
+            ]
+          },
+          {
+            "name": "ChatAnchor",
+            "website": "https://chatanchor.example.com/",
+            "type": "indirect",
+            "description": "Chat-first engagement tool.",
+            "targetCustomers": "Small and mid-size service teams",
+            "coreOffering": "Website chat and bots",
+            "keyFeatures": [
+              "Live chat",
+              "Bots"
+            ],
+            "pricingSummary": "Flat $99 per account per month",
+            "positioning": "Chat-first engagement tool.",
+            "differentiators": [
+              "Excellent chat"
+            ],
+            "strengths": [
+              "Excellent chat"
+            ],
+            "weaknesses": [
+              "Weak email handling"
+            ],
+            "customerFeedback": [],
+            "sourceIds": [
+              "CR-S4"
+            ]
+          },
+          {
+            "name": "InboxOrchard",
+            "website": "https://inboxorchard.example.com/",
+            "type": "indirect",
+            "description": "Team email client with assignment.",
+            "targetCustomers": "Small and mid-size service teams",
+            "coreOffering": "Team email",
+            "keyFeatures": [
+              "Shared labels",
+              "Assignments"
+            ],
+            "pricingSummary": null,
+            "positioning": "Team email client with assignment.",
+            "differentiators": [
+              "Familiar email feel"
+            ],
+            "strengths": [
+              "Familiar email feel"
+            ],
+            "weaknesses": [
+              "No ticket metrics"
+            ],
+            "customerFeedback": [],
+            "sourceIds": [
+              "CR-S5"
+            ]
+          }
+        ],
+        "featureMatrix": {
+          "features": [
+            "Shared inbox",
+            "Knowledge base",
+            "Live chat",
+            "AI reply drafts",
+            "CRM integrations",
+            "Advanced reporting"
+          ],
+          "rows": [
+            {
+              "company": "NovaDesk",
+              "isTarget": true,
+              "values": {
+                "Shared inbox": "yes",
+                "Knowledge base": "yes",
+                "Live chat": "yes",
+                "AI reply drafts": "no",
+                "CRM integrations": "partial",
+                "Advanced reporting": "partial"
+              }
+            },
+            {
+              "company": "HelpHarbor",
+              "isTarget": false,
+              "values": {
+                "Shared inbox": "yes",
+                "Knowledge base": "yes",
+                "Live chat": "yes",
+                "AI reply drafts": "yes",
+                "CRM integrations": "yes",
+                "Advanced reporting": "partial"
+              }
+            },
+            {
+              "company": "TicketLoom",
+              "isTarget": false,
+              "values": {
+                "Shared inbox": "yes",
+                "Knowledge base": "yes",
+                "Live chat": "partial",
+                "AI reply drafts": "yes",
+                "CRM integrations": "yes",
+                "Advanced reporting": "yes"
+              }
+            },
+            {
+              "company": "ReplyNest",
+              "isTarget": false,
+              "values": {
+                "Shared inbox": "yes",
+                "Knowledge base": "no",
+                "Live chat": "no",
+                "AI reply drafts": "no",
+                "CRM integrations": "partial",
+                "Advanced reporting": "no"
+              }
+            },
+            {
+              "company": "ChatAnchor",
+              "isTarget": false,
+              "values": {
+                "Shared inbox": "partial",
+                "Knowledge base": "no",
+                "Live chat": "yes",
+                "AI reply drafts": "yes",
+                "CRM integrations": "no",
+                "Advanced reporting": "partial"
+              }
+            },
+            {
+              "company": "InboxOrchard",
+              "isTarget": false,
+              "values": {
+                "Shared inbox": "yes",
+                "Knowledge base": "no",
+                "Live chat": "no",
+                "AI reply drafts": "unknown",
+                "CRM integrations": "partial",
+                "Advanced reporting": "no"
+              }
+            }
+          ]
+        },
+        "advantages": [
+          "Faster setup than full suites",
+          "Includes a knowledge base that the cheapest rival lacks"
+        ],
+        "disadvantages": [
+          "No AI drafting yet",
+          "Fewer CRM integrations"
+        ],
+        "underservedSegments": [
+          "Agencies supporting several clients",
+          "Founder-led support teams"
+        ],
+        "marketGaps": [
+          {
+            "title": "Simple tool with AI included",
+            "description": "AI drafting tends to come with heavier suites.",
+            "sourceIds": [
+              "CR-S1",
+              "CR-S2"
+            ]
+          }
+        ],
+        "differentiationOpportunities": [
+          "Time-to-value guarantee",
+          "Human-approved AI drafts at no per-resolution fee"
+        ],
+        "positioningRecommendations": [
+          "Position as the help desk a small team finishes setting up."
+        ],
+        "positioning": {
+          "xAxis": "Ease of setup",
+          "yAxis": "Feature breadth",
+          "rubric": "Analyst judgement on a 1–5 scale from public feature pages. Setup: 5 = self-serve in a day, 1 = needs consultants. Breadth: count of the six matrix features (1 = one or fewer, 5 = five or more). Qualitative, not measured.",
+          "points": [
+            {
+              "company": "NovaDesk",
+              "x": 5,
+              "y": 3,
+              "rationale": "Rubric applied to the sample feature matrix.",
+              "isTarget": true
+            },
+            {
+              "company": "HelpHarbor",
+              "x": 3,
+              "y": 5,
+              "rationale": "Rubric applied to the sample feature matrix.",
+              "isTarget": false
+            },
+            {
+              "company": "TicketLoom",
+              "x": 2,
+              "y": 5,
+              "rationale": "Rubric applied to the sample feature matrix.",
+              "isTarget": false
+            },
+            {
+              "company": "ReplyNest",
+              "x": 5,
+              "y": 1,
+              "rationale": "Rubric applied to the sample feature matrix.",
+              "isTarget": false
+            },
+            {
+              "company": "ChatAnchor",
+              "x": 4,
+              "y": 2,
+              "rationale": "Rubric applied to the sample feature matrix.",
+              "isTarget": false
+            },
+            {
+              "company": "InboxOrchard",
+              "x": 4,
+              "y": 1,
+              "rationale": "Rubric applied to the sample feature matrix.",
+              "isTarget": false
+            }
+          ]
+        }
+      }
+    },
+    "seo-analyst": {
+      "schemaVersion": "1.0",
+      "reportId": "demo-novadesk",
+      "agentName": "seo-analyst",
+      "businessName": "NovaDesk",
+      "website": "https://novadesk.example.com/",
+      "researchDate": "2026-12-01T09:00:00.000Z",
+      "status": "completed",
+      "sources": [
+        {
+          "id": "SEO-S1",
+          "title": "NovaDesk homepage",
+          "url": "https://novadesk.example.com/",
+          "publisher": "novadesk.example.com",
+          "accessDate": "2026-12-01",
+          "sourceType": "official website (fictional)",
+          "summary": "Homepage title, headings and content."
+        },
+        {
+          "id": "SEO-S2",
+          "title": "NovaDesk blog",
+          "url": "https://novadesk.example.com/blog",
+          "publisher": "novadesk.example.com",
+          "accessDate": "2026-12-01",
+          "sourceType": "official website (fictional)",
+          "summary": "Blog index with a handful of older posts."
+        }
+      ],
+      "findings": [
+        {
+          "id": "SEO-F1",
+          "title": "Homepage title is brand only",
+          "description": "The title does not describe the product category.",
+          "classification": "Verified fact",
+          "confidence": "High",
+          "sourceIds": [
+            "BA-S1"
+          ]
+        },
+        {
+          "id": "SEO-F2",
+          "title": "Blog cadence has stalled",
+          "description": "The blog shows few posts and no comparison content.",
+          "classification": "Verified fact",
+          "confidence": "High",
+          "sourceIds": [
+            "SEO-S2"
+          ]
+        }
+      ],
+      "recommendations": [
+        {
+          "id": "SEO-R1",
+          "title": "Rewrite homepage title and description",
+          "description": "Use category language in title, description and H1.",
+          "rationale": "Search snippets do not say what NovaDesk does.",
+          "problem": "Search snippets do not say what NovaDesk does.",
+          "category": "website",
+          "priority": "High",
+          "impact": "Medium",
+          "effort": "Low",
+          "steps": [
+            "Draft variants",
+            "Publish",
+            "Review in search console after four weeks"
+          ],
+          "owner": "Marketing Lead",
+          "horizon": 30,
+          "successMeasure": "Homepage click-through rate",
+          "dependencies": [],
+          "sourceIds": [
+            "BA-S1"
+          ]
+        },
+        {
+          "id": "SEO-R2",
+          "title": "Build a shared-inbox content cluster",
+          "description": "One pillar guide plus supporting articles.",
+          "rationale": "No content answers evaluation-stage searches.",
+          "problem": "No content answers evaluation-stage searches.",
+          "category": "marketing",
+          "priority": "Medium",
+          "impact": "High",
+          "effort": "Medium",
+          "steps": [
+            "Outline cluster",
+            "Publish pillar",
+            "Add internal links"
+          ],
+          "owner": "Content Marketer",
+          "horizon": 60,
+          "successMeasure": "Organic trial signups",
+          "dependencies": [
+            "SEO-R1"
+          ],
+          "sourceIds": [
+            "SEO-S2"
+          ]
+        }
+      ],
+      "limitations": [
+        "Demo report — fictional sample data. Nothing here was researched.",
+        "No rankings, traffic, backlinks or performance scores are reported."
+      ],
+      "data": {
+        "checks": [
+          {
+            "id": "SEO-C1",
+            "category": "Metadata",
+            "name": "Descriptive page title",
+            "status": "failed",
+            "note": "Title is the brand name only.",
+            "sourceIds": [
+              "BA-S1"
+            ]
+          },
+          {
+            "id": "SEO-C2",
+            "category": "Metadata",
+            "name": "Meta description",
+            "status": "failed",
+            "note": "No description observed.",
+            "sourceIds": [
+              "BA-S1"
+            ]
+          },
+          {
+            "id": "SEO-C3",
+            "category": "Structure",
+            "name": "Single clear H1",
+            "status": "passed",
+            "note": "One H1 present.",
+            "sourceIds": [
+              "BA-S1"
+            ]
+          },
+          {
+            "id": "SEO-C4",
+            "category": "Structure",
+            "name": "Logical subheadings",
+            "status": "passed",
+            "note": "Sections use subheadings.",
+            "sourceIds": [
+              "BA-S1"
+            ]
+          },
+          {
+            "id": "SEO-C5",
+            "category": "URLs",
+            "name": "Readable URL structure",
+            "status": "passed",
+            "note": "Short descriptive paths.",
+            "sourceIds": [
+              "BA-S1"
+            ]
+          },
+          {
+            "id": "SEO-C6",
+            "category": "Content",
+            "name": "Depth on key pages",
+            "status": "failed",
+            "note": "Product page is thin.",
+            "sourceIds": [
+              "BA-S1"
+            ]
+          },
+          {
+            "id": "SEO-C7",
+            "category": "Crawling",
+            "name": "XML sitemap available",
+            "status": "passed",
+            "note": "Sample sitemap found.",
+            "sourceIds": [
+              "BA-S1"
+            ]
+          },
+          {
+            "id": "SEO-C8",
+            "category": "Crawling",
+            "name": "robots.txt available",
+            "status": "passed",
+            "note": "Sample file found.",
+            "sourceIds": [
+              "BA-S1"
+            ]
+          },
+          {
+            "id": "SEO-C9",
+            "category": "Accessibility",
+            "name": "Image alternative text",
+            "status": "not_assessed",
+            "note": "Raw HTML was not available.",
+            "sourceIds": []
+          },
+          {
+            "id": "SEO-C10",
+            "category": "Structured data",
+            "name": "Schema markup",
+            "status": "not_assessed",
+            "note": "Cannot be verified from converted page text.",
+            "sourceIds": []
+          },
+          {
+            "id": "SEO-C11",
+            "category": "Performance",
+            "name": "Core Web Vitals",
+            "status": "not_assessed",
+            "note": "Requires a measurement tool.",
+            "sourceIds": []
+          }
+        ],
+        "issues": [
+          {
+            "id": "SEO-I1",
+            "title": "Title does not describe the product",
+            "description": "The homepage title is only the brand name.",
+            "evidence": "Observed title: 'NovaDesk'.",
+            "severity": "High",
+            "businessImpact": "Lower relevance and click-through for category searches.",
+            "solution": "Include 'help desk' and 'shared inbox' in the title.",
+            "effort": "Low",
+            "sourceUrl": "https://novadesk.example.com/"
+          },
+          {
+            "id": "SEO-I2",
+            "title": "Meta description missing",
+            "description": "No description was observed.",
+            "evidence": "Sample homepage has no description text.",
+            "severity": "Medium",
+            "businessImpact": "Search engines choose their own snippet.",
+            "solution": "Write a 150-character description with the setup promise.",
+            "effort": "Low",
+            "sourceUrl": "https://novadesk.example.com/"
+          },
+          {
+            "id": "SEO-I3",
+            "title": "Product page is thin",
+            "description": "Feature descriptions are one line each.",
+            "evidence": "Sample product page content.",
+            "severity": "Medium",
+            "businessImpact": "Fewer matching queries and weaker persuasion.",
+            "solution": "Add a section per module with examples.",
+            "effort": "Medium",
+            "sourceUrl": "https://novadesk.example.com/product"
+          },
+          {
+            "id": "SEO-I4",
+            "title": "No comparison or alternative pages",
+            "description": "Evaluation-stage searches have no landing page.",
+            "evidence": "Sample blog and navigation.",
+            "severity": "High",
+            "businessImpact": "Competitors capture comparison traffic.",
+            "solution": "Publish comparison pages.",
+            "effort": "Medium",
+            "sourceUrl": "https://novadesk.example.com/blog"
+          },
+          {
+            "id": "SEO-I5",
+            "title": "Blog posts lack internal links",
+            "description": "Posts do not link to product pages.",
+            "evidence": "Sample blog posts.",
+            "severity": "Low",
+            "businessImpact": "Weaker journey from content to trial.",
+            "solution": "Add contextual links.",
+            "effort": "Low",
+            "sourceUrl": "https://novadesk.example.com/blog"
+          }
+        ],
+        "keywords": [
+          {
+            "keyword": "shared inbox software",
+            "intent": "Commercial",
+            "rationale": "Matches the product category and audience. No search volume is claimed.",
+            "priority": "High"
+          },
+          {
+            "keyword": "help desk for small teams",
+            "intent": "Commercial",
+            "rationale": "Matches the product category and audience. No search volume is claimed.",
+            "priority": "High"
+          },
+          {
+            "keyword": "customer support software for SaaS",
+            "intent": "Commercial",
+            "rationale": "Matches the product category and audience. No search volume is claimed.",
+            "priority": "High"
+          },
+          {
+            "keyword": "shared mailbox alternative",
+            "intent": "Commercial",
+            "rationale": "Matches the product category and audience. No search volume is claimed.",
+            "priority": "High"
+          },
+          {
+            "keyword": "how to manage support email as a team",
+            "intent": "Informational",
+            "rationale": "Matches the product category and audience. No search volume is claimed.",
+            "priority": "Medium"
+          },
+          {
+            "keyword": "knowledge base software",
+            "intent": "Commercial",
+            "rationale": "Matches the product category and audience. No search volume is claimed.",
+            "priority": "Medium"
+          },
+          {
+            "keyword": "first response time best practices",
+            "intent": "Informational",
+            "rationale": "Matches the product category and audience. No search volume is claimed.",
+            "priority": "Medium"
+          }
+        ],
+        "contentGaps": [
+          "Comparison pages",
+          "Migration guides",
+          "Use-case pages for agencies"
+        ],
+        "blogTopics": [
+          {
+            "title": "Shared inbox vs help desk: when to switch",
+            "targetKeyword": "shared mailbox alternative",
+            "intent": "Informational"
+          },
+          {
+            "title": "A support setup you can finish in one day",
+            "targetKeyword": "help desk for small teams",
+            "intent": "Informational"
+          },
+          {
+            "title": "Measuring first response time without a data team",
+            "targetKeyword": "first response time best practices",
+            "intent": "Informational"
+          },
+          {
+            "title": "Writing help articles that cut repeat tickets",
+            "targetKeyword": "knowledge base software",
+            "intent": "Informational"
+          }
+        ],
+        "suggestedTitle": "NovaDesk — Shared Inbox & Help Desk for Small SaaS Teams",
+        "suggestedMetaDescription": "Give your team one place to answer customers. Shared inbox, knowledge base and chat, set up in a day.",
+        "contentStructure": [
+          "Outcome-led hero",
+          "Problem with shared email",
+          "Three product modules",
+          "Setup in one day",
+          "Proof from customers",
+          "Pricing summary",
+          "FAQ"
+        ],
+        "plan": [
+          {
+            "period": "Week 1",
+            "actions": [
+              "Fix title, description and H1"
+            ]
+          },
+          {
+            "period": "Week 2",
+            "actions": [
+              "Expand the product page",
+              "Add internal links"
+            ]
+          },
+          {
+            "period": "Week 3",
+            "actions": [
+              "Publish first comparison page"
+            ]
+          },
+          {
+            "period": "Week 4",
+            "actions": [
+              "Publish pillar guide",
+              "Set up measurement"
+            ]
+          }
+        ]
+      }
+    },
+    "marketing-strategist": {
+      "schemaVersion": "1.0",
+      "reportId": "demo-novadesk",
+      "agentName": "marketing-strategist",
+      "businessName": "NovaDesk",
+      "website": "https://novadesk.example.com/",
+      "researchDate": "2026-12-01T09:00:00.000Z",
+      "status": "completed",
+      "sources": [
+        {
+          "id": "MS-S1",
+          "title": "NovaDesk homepage",
+          "url": "https://novadesk.example.com/",
+          "publisher": "novadesk.example.com",
+          "accessDate": "2026-12-01",
+          "sourceType": "official website (fictional)",
+          "summary": "Messaging centres on 'support made simple'."
+        },
+        {
+          "id": "MS-S2",
+          "title": "NovaDesk blog",
+          "url": "https://novadesk.example.com/blog",
+          "publisher": "novadesk.example.com",
+          "accessDate": "2026-12-01",
+          "sourceType": "official website (fictional)",
+          "summary": "Occasional posts; no email capture observed."
+        }
+      ],
+      "findings": [
+        {
+          "id": "MS-F1",
+          "title": "Messaging is generic",
+          "description": "'Support made simple' does not distinguish from rivals.",
+          "classification": "Analytical inference",
+          "confidence": "Medium",
+          "sourceIds": [
+            "BA-S1"
+          ]
+        },
+        {
+          "id": "MS-F2",
+          "title": "No email capture on the blog",
+          "description": "Readers have no next step besides a trial.",
+          "classification": "Verified fact",
+          "confidence": "High",
+          "sourceIds": [
+            "SEO-S2"
+          ]
+        }
+      ],
+      "recommendations": [
+        {
+          "id": "MS-R1",
+          "title": "Add a lead magnet and nurture sequence",
+          "description": "Offer a support inbox checklist with a five-email sequence.",
+          "rationale": "Visitors who are not ready to trial are lost.",
+          "problem": "Visitors who are not ready to trial are lost.",
+          "category": "marketing",
+          "priority": "High",
+          "impact": "Medium",
+          "effort": "Low",
+          "steps": [
+            "Write checklist",
+            "Add form",
+            "Automate sequence"
+          ],
+          "owner": "Marketing Lead",
+          "horizon": 30,
+          "successMeasure": "Email signups per week",
+          "dependencies": [],
+          "sourceIds": [
+            "SEO-S2"
+          ]
+        },
+        {
+          "id": "MS-R2",
+          "title": "Launch a customer referral programme",
+          "description": "Give account credit to both sides.",
+          "rationale": "Happy customers have no reason to refer.",
+          "problem": "Happy customers have no reason to refer.",
+          "category": "marketing",
+          "priority": "Low",
+          "impact": "Medium",
+          "effort": "Medium",
+          "steps": [
+            "Define reward",
+            "Add in-app prompt"
+          ],
+          "owner": "Growth Lead",
+          "horizon": 90,
+          "successMeasure": "Referred trials",
+          "dependencies": [],
+          "sourceIds": []
+        },
+        {
+          "id": "MS-R3",
+          "title": "Qualify inbound demo requests automatically",
+          "description": "Score form answers and route large accounts to sales.",
+          "rationale": "Founders spend time on poor-fit leads.",
+          "problem": "Founders spend time on poor-fit leads.",
+          "category": "ai_automation",
+          "priority": "Medium",
+          "impact": "Medium",
+          "effort": "Low",
+          "steps": [
+            "Define fit rules",
+            "Connect form to CRM",
+            "Review weekly"
+          ],
+          "owner": "Revenue Operations",
+          "horizon": 60,
+          "successMeasure": "Time to first sales reply",
+          "dependencies": [],
+          "sourceIds": []
+        }
+      ],
+      "limitations": [
+        "Demo report — fictional sample data. Nothing here was researched.",
+        "No ad spend, conversion rate or acquisition cost is assumed."
+      ],
+      "data": {
+        "overview": "Lead with the one-day setup promise, capture evaluation-stage demand with comparison content, and nurture visitors who are not ready to trial.",
+        "positioning": "Current messaging says simple. Recommended: the help desk a small team finishes setting up today.",
+        "observations": [
+          {
+            "title": "Homepage promise is broad",
+            "description": "Simplicity is claimed without proof.",
+            "sourceIds": [
+              "BA-S1"
+            ]
+          },
+          {
+            "title": "Content is product news",
+            "description": "Little content answers buyer questions.",
+            "sourceIds": [
+              "SEO-S2"
+            ]
+          }
+        ],
+        "channels": [
+          {
+            "name": "Search content",
+            "objective": "Capture evaluation demand",
+            "audience": "Support leads",
+            "steps": [
+              "Publish comparison pages",
+              "Build a topic cluster"
+            ],
+            "resources": [
+              "Writer",
+              "Product input"
+            ],
+            "impact": "High",
+            "difficulty": "Medium",
+            "priority": "High",
+            "measurement": "Organic trials"
+          },
+          {
+            "name": "Review sites",
+            "objective": "Build trust during evaluation",
+            "audience": "Buyers comparing tools",
+            "steps": [
+              "Ask happy customers for reviews",
+              "Answer every review"
+            ],
+            "resources": [
+              "Customer success time"
+            ],
+            "impact": "Medium",
+            "difficulty": "Low",
+            "priority": "Medium",
+            "measurement": "New reviews per month"
+          },
+          {
+            "name": "Agency partnerships",
+            "objective": "Reach many end accounts",
+            "audience": "Support and dev agencies",
+            "steps": [
+              "Create partner terms",
+              "Recruit five pilots"
+            ],
+            "resources": [
+              "Partner owner"
+            ],
+            "impact": "Medium",
+            "difficulty": "High",
+            "priority": "Low",
+            "measurement": "Partner-sourced accounts"
+          }
+        ],
+        "funnel": [
+          {
+            "stage": "Awareness",
+            "goal": "Be found for shared inbox problems",
+            "tactics": [
+              "Search content",
+              "LinkedIn posts"
+            ],
+            "kpis": [
+              "Qualified visits"
+            ]
+          },
+          {
+            "stage": "Consideration",
+            "goal": "Show fit quickly",
+            "tactics": [
+              "Comparison pages",
+              "Two-minute tour"
+            ],
+            "kpis": [
+              "Tour completions"
+            ]
+          },
+          {
+            "stage": "Conversion",
+            "goal": "Start and finish setup",
+            "tactics": [
+              "Guided trial"
+            ],
+            "kpis": [
+              "Trial activation rate"
+            ]
+          },
+          {
+            "stage": "Retention",
+            "goal": "Expand usage",
+            "tactics": [
+              "Health reviews",
+              "Feature emails"
+            ],
+            "kpis": [
+              "Seat expansion"
+            ]
+          }
+        ],
+        "campaigns": [
+          {
+            "name": "Live in a Day challenge",
+            "objective": "Drive trials",
+            "audience": "Small SaaS teams",
+            "steps": [
+              "Create landing page",
+              "Promote on LinkedIn and email"
+            ],
+            "resources": [
+              "Landing page",
+              "Design"
+            ],
+            "impact": "High",
+            "difficulty": "Low",
+            "priority": "High",
+            "measurement": "Campaign trial signups"
+          },
+          {
+            "name": "Goodbye Shared Password",
+            "objective": "Drive trials",
+            "audience": "Small SaaS teams",
+            "steps": [
+              "Create landing page",
+              "Promote on LinkedIn and email"
+            ],
+            "resources": [
+              "Landing page",
+              "Design"
+            ],
+            "impact": "High",
+            "difficulty": "Low",
+            "priority": "High",
+            "measurement": "Campaign trial signups"
+          },
+          {
+            "name": "Founder Handoff Week",
+            "objective": "Drive evaluation",
+            "audience": "Small SaaS teams",
+            "steps": [
+              "Create landing page",
+              "Promote on LinkedIn and email"
+            ],
+            "resources": [
+              "Landing page",
+              "Design"
+            ],
+            "impact": "Medium",
+            "difficulty": "Low",
+            "priority": "Medium",
+            "measurement": "Campaign trial signups"
+          },
+          {
+            "name": "Switch Without the Weekend",
+            "objective": "Drive evaluation",
+            "audience": "Small SaaS teams",
+            "steps": [
+              "Create landing page",
+              "Promote on LinkedIn and email"
+            ],
+            "resources": [
+              "Landing page",
+              "Design"
+            ],
+            "impact": "Medium",
+            "difficulty": "Medium",
+            "priority": "Medium",
+            "measurement": "Campaign trial signups"
+          },
+          {
+            "name": "Answer Once",
+            "objective": "Drive evaluation",
+            "audience": "Small SaaS teams",
+            "steps": [
+              "Create landing page",
+              "Promote on LinkedIn and email"
+            ],
+            "resources": [
+              "Landing page",
+              "Design"
+            ],
+            "impact": "Medium",
+            "difficulty": "Low",
+            "priority": "Medium",
+            "measurement": "Campaign trial signups"
+          }
+        ],
+        "socialIdeas": [
+          {
+            "title": "Before and after of a messy inbox",
+            "platform": "LinkedIn",
+            "format": "Post",
+            "hook": "Before and after of a messy inbox: what small support teams get wrong"
+          },
+          {
+            "title": "60-second setup clip",
+            "platform": "LinkedIn",
+            "format": "Post",
+            "hook": "60-second setup clip: what small support teams get wrong"
+          },
+          {
+            "title": "Support reply teardown",
+            "platform": "YouTube Shorts",
+            "format": "Short video",
+            "hook": "Support reply teardown: what small support teams get wrong"
+          },
+          {
+            "title": "Founder handoff story",
+            "platform": "LinkedIn",
+            "format": "Post",
+            "hook": "Founder handoff story: what small support teams get wrong"
+          },
+          {
+            "title": "Checklist carousel",
+            "platform": "LinkedIn",
+            "format": "Post",
+            "hook": "Checklist carousel: what small support teams get wrong"
+          },
+          {
+            "title": "Myth: you need a big help desk",
+            "platform": "YouTube Shorts",
+            "format": "Short video",
+            "hook": "Myth: you need a big help desk: what small support teams get wrong"
+          },
+          {
+            "title": "Customer question of the week",
+            "platform": "LinkedIn",
+            "format": "Post",
+            "hook": "Customer question of the week: what small support teams get wrong"
+          },
+          {
+            "title": "First response time explainer",
+            "platform": "LinkedIn",
+            "format": "Post",
+            "hook": "First response time explainer: what small support teams get wrong"
+          },
+          {
+            "title": "Behind the roadmap",
+            "platform": "YouTube Shorts",
+            "format": "Short video",
+            "hook": "Behind the roadmap: what small support teams get wrong"
+          },
+          {
+            "title": "Agency workflow tour",
+            "platform": "LinkedIn",
+            "format": "Post",
+            "hook": "Agency workflow tour: what small support teams get wrong"
+          }
+        ],
+        "adConcepts": [
+          {
+            "title": "Duplicate replies",
+            "headline": "Two people. One customer. Oops.",
+            "body": "NovaDesk gives your team one clear queue for every customer question.",
+            "audience": "B2B SaaS support leads",
+            "channel": "LinkedIn"
+          },
+          {
+            "title": "One day",
+            "headline": "Your help desk, live by tonight",
+            "body": "NovaDesk gives your team one clear queue for every customer question.",
+            "audience": "B2B SaaS support leads",
+            "channel": "LinkedIn"
+          },
+          {
+            "title": "Founder handoff",
+            "headline": "Get support out of your inbox",
+            "body": "NovaDesk gives your team one clear queue for every customer question.",
+            "audience": "B2B SaaS support leads",
+            "channel": "LinkedIn"
+          },
+          {
+            "title": "Plain pricing",
+            "headline": "One seat price, no surprises",
+            "body": "NovaDesk gives your team one clear queue for every customer question.",
+            "audience": "B2B SaaS support leads",
+            "channel": "LinkedIn"
+          },
+          {
+            "title": "Migration",
+            "headline": "Switch help desks without losing history",
+            "body": "NovaDesk gives your team one clear queue for every customer question.",
+            "audience": "B2B SaaS support leads",
+            "channel": "LinkedIn"
+          }
+        ],
+        "leadMagnets": [
+          {
+            "title": "Support inbox checklist",
+            "description": "Twenty checks before adding a second support person."
+          },
+          {
+            "title": "First-reply calculator",
+            "description": "Estimate backlog from your own numbers."
+          },
+          {
+            "title": "Help article templates",
+            "description": "Ten ready-to-edit article outlines."
+          }
+        ],
+        "emailCampaigns": [
+          {
+            "name": "Welcome",
+            "subject": "Your first 10 minutes",
+            "purpose": "Activate",
+            "audience": "Trial and customer contacts"
+          },
+          {
+            "name": "Stalled setup",
+            "subject": "Stuck on the mailbox step?",
+            "purpose": "Recover",
+            "audience": "Trial and customer contacts"
+          },
+          {
+            "name": "Proof",
+            "subject": "How a four-person team runs support",
+            "purpose": "Convert",
+            "audience": "Trial and customer contacts"
+          },
+          {
+            "name": "Expansion",
+            "subject": "Add chat in two clicks",
+            "purpose": "Expand",
+            "audience": "Trial and customer contacts"
+          },
+          {
+            "name": "Win-back",
+            "subject": "What changed since you left",
+            "purpose": "Reactivate",
+            "audience": "Trial and customer contacts"
+          }
+        ],
+        "landingPage": [
+          {
+            "name": "Show the setup timeline above the fold",
+            "objective": "Raise trial starts",
+            "audience": "New visitors",
+            "steps": [
+              "Add three-step visual",
+              "A/B test headline"
+            ],
+            "resources": [
+              "Designer"
+            ],
+            "impact": "High",
+            "difficulty": "Low",
+            "priority": "High",
+            "measurement": "Visit-to-trial rate"
+          }
+        ],
+        "kpis": [
+          {
+            "name": "Activation rate",
+            "definition": "Trials that send a first reply within 48 hours ÷ all trials"
+          },
+          {
+            "name": "Qualified trials",
+            "definition": "Trials from companies matching the target profile"
+          }
+        ],
+        "automations": [
+          {
+            "title": "Trial nudges",
+            "description": "Email based on the incomplete setup step.",
+            "problem": "Stalled onboarding"
+          },
+          {
+            "title": "Knowledge base assistant",
+            "description": "Suggest articles before a ticket is sent.",
+            "problem": "Repeat questions"
+          }
+        ],
+        "plan": [
+          {
+            "period": "Days 1–7",
+            "actions": [
+              "Rewrite hero message",
+              "Instrument activation"
+            ]
+          },
+          {
+            "period": "Days 8–14",
+            "actions": [
+              "Publish checklist and form"
+            ]
+          },
+          {
+            "period": "Days 15–21",
+            "actions": [
+              "Run Live in a Day campaign"
+            ]
+          },
+          {
+            "period": "Days 22–30",
+            "actions": [
+              "Review results",
+              "Choose next channel"
+            ]
+          }
+        ]
+      }
+    },
+    "pricing-analyst": {
+      "schemaVersion": "1.0",
+      "reportId": "demo-novadesk",
+      "agentName": "pricing-analyst",
+      "businessName": "NovaDesk",
+      "website": "https://novadesk.example.com/",
+      "researchDate": "2026-12-01T09:00:00.000Z",
+      "status": "completed",
+      "sources": [
+        {
+          "id": "PA-S1",
+          "title": "NovaDesk pricing",
+          "url": "https://novadesk.example.com/pricing",
+          "publisher": "novadesk.example.com",
+          "accessDate": "2026-12-01",
+          "sourceType": "pricing page (fictional)",
+          "summary": "Free, Starter, Growth and Enterprise tiers."
+        },
+        {
+          "id": "PA-S2",
+          "title": "helpharbor pricing",
+          "url": "https://helpharbor.example.com/pricing",
+          "publisher": "helpharbor.example.com",
+          "accessDate": "2026-12-01",
+          "sourceType": "pricing page (fictional)",
+          "summary": "Fictional sample pricing."
+        },
+        {
+          "id": "PA-S3",
+          "title": "ticketloom pricing",
+          "url": "https://ticketloom.example.com/pricing",
+          "publisher": "ticketloom.example.com",
+          "accessDate": "2026-12-01",
+          "sourceType": "pricing page (fictional)",
+          "summary": "Fictional sample pricing."
+        },
+        {
+          "id": "PA-S4",
+          "title": "replynest pricing",
+          "url": "https://replynest.example.com/pricing",
+          "publisher": "replynest.example.com",
+          "accessDate": "2026-12-01",
+          "sourceType": "pricing page (fictional)",
+          "summary": "Fictional sample pricing."
+        },
+        {
+          "id": "PA-S5",
+          "title": "chatanchor pricing",
+          "url": "https://chatanchor.example.com/pricing",
+          "publisher": "chatanchor.example.com",
+          "accessDate": "2026-12-01",
+          "sourceType": "pricing page (fictional)",
+          "summary": "Fictional sample pricing."
+        },
+        {
+          "id": "PA-S6",
+          "title": "inboxorchard pricing",
+          "url": "https://inboxorchard.example.com/pricing",
+          "publisher": "inboxorchard.example.com",
+          "accessDate": "2026-12-01",
+          "sourceType": "pricing page (fictional)",
+          "summary": "Fictional sample pricing."
+        }
+      ],
+      "findings": [
+        {
+          "id": "PA-F1",
+          "title": "Annual billing gives a discount",
+          "description": "Starter is $19 billed annually or $24 monthly.",
+          "classification": "Verified fact",
+          "confidence": "High",
+          "sourceIds": [
+            "PA-S1"
+          ]
+        },
+        {
+          "id": "PA-F2",
+          "title": "Enterprise is quote-only",
+          "description": "No public Enterprise price.",
+          "classification": "Verified fact",
+          "confidence": "High",
+          "sourceIds": [
+            "PA-S1"
+          ]
+        }
+      ],
+      "recommendations": [
+        {
+          "id": "PA-R1",
+          "title": "Make plan differences scannable",
+          "description": "Add a comparison table and a recommended plan.",
+          "rationale": "Buyers cannot quickly see what Growth adds.",
+          "problem": "Buyers cannot quickly see what Growth adds.",
+          "category": "pricing",
+          "priority": "High",
+          "impact": "Medium",
+          "effort": "Low",
+          "steps": [
+            "List differences",
+            "Design table",
+            "Add FAQ"
+          ],
+          "owner": "Product Marketing",
+          "horizon": 30,
+          "successMeasure": "Pricing page to trial rate",
+          "dependencies": [],
+          "sourceIds": [
+            "PA-S1"
+          ]
+        },
+        {
+          "id": "PA-R2",
+          "title": "Test an AI drafting add-on",
+          "description": "Offer drafting as a per-user add-on.",
+          "rationale": "No route to earn more from heavy users.",
+          "problem": "No route to earn more from heavy users.",
+          "category": "pricing",
+          "priority": "Medium",
+          "impact": "High",
+          "effort": "Medium",
+          "steps": [
+            "Survey customers",
+            "Pilot with ten accounts",
+            "Set price from results"
+          ],
+          "owner": "Founder",
+          "horizon": 90,
+          "successMeasure": "Add-on attach rate",
+          "dependencies": [
+            "BA-R3"
+          ],
+          "sourceIds": [
+            "PA-S1",
+            "PA-S2"
+          ]
+        }
+      ],
+      "limitations": [
+        "Demo report — fictional sample data. Nothing here was researched.",
+        "All prices are invented for demonstration."
+      ],
+      "data": {
+        "model": "Per-user subscription with a free tier and quote-based Enterprise",
+        "transparency": {
+          "level": "partial",
+          "notes": "Self-serve tiers are public; Enterprise requires contact."
+        },
+        "freePlan": true,
+        "freeTrial": "14 days on Growth",
+        "enterprise": "Custom quote",
+        "plans": [
+          {
+            "company": "NovaDesk",
+            "name": "Free",
+            "priceType": "free",
+            "amount": 0,
+            "currency": "USD",
+            "interval": "month",
+            "unit": "per_user",
+            "annualBillingRequired": null,
+            "limits": [
+              "2 users",
+              "1 mailbox"
+            ],
+            "features": [
+              "Shared inbox"
+            ],
+            "valueProposition": null,
+            "observedDate": "2026-12-01",
+            "sourceUrl": "https://novadesk.example.com/pricing",
+            "sourceIds": [
+              "PA-S1"
+            ]
+          },
+          {
+            "company": "NovaDesk",
+            "name": "Starter (annual)",
+            "priceType": "published",
+            "amount": 19,
+            "currency": "USD",
+            "interval": "month",
+            "unit": "per_user",
+            "annualBillingRequired": true,
+            "limits": [
+              "3 mailboxes"
+            ],
+            "features": [
+              "Shared inbox",
+              "Knowledge base"
+            ],
+            "valueProposition": null,
+            "observedDate": "2026-12-01",
+            "sourceUrl": "https://novadesk.example.com/pricing",
+            "sourceIds": [
+              "PA-S1"
+            ]
+          },
+          {
+            "company": "NovaDesk",
+            "name": "Starter (monthly)",
+            "priceType": "published",
+            "amount": 24,
+            "currency": "USD",
+            "interval": "month",
+            "unit": "per_user",
+            "annualBillingRequired": false,
+            "limits": [
+              "3 mailboxes"
+            ],
+            "features": [
+              "Shared inbox",
+              "Knowledge base"
+            ],
+            "valueProposition": null,
+            "observedDate": "2026-12-01",
+            "sourceUrl": "https://novadesk.example.com/pricing",
+            "sourceIds": [
+              "PA-S1"
+            ]
+          },
+          {
+            "company": "NovaDesk",
+            "name": "Growth (annual)",
+            "priceType": "published",
+            "amount": 49,
+            "currency": "USD",
+            "interval": "month",
+            "unit": "per_user",
+            "annualBillingRequired": true,
+            "limits": [
+              "Unlimited mailboxes"
+            ],
+            "features": [
+              "Chat widget",
+              "Reports",
+              "Automations"
+            ],
+            "valueProposition": null,
+            "observedDate": "2026-12-01",
+            "sourceUrl": "https://novadesk.example.com/pricing",
+            "sourceIds": [
+              "PA-S1"
+            ]
+          },
+          {
+            "company": "NovaDesk",
+            "name": "Growth (monthly)",
+            "priceType": "published",
+            "amount": 59,
+            "currency": "USD",
+            "interval": "month",
+            "unit": "per_user",
+            "annualBillingRequired": false,
+            "limits": [
+              "Unlimited mailboxes"
+            ],
+            "features": [
+              "Chat widget",
+              "Reports",
+              "Automations"
+            ],
+            "valueProposition": null,
+            "observedDate": "2026-12-01",
+            "sourceUrl": "https://novadesk.example.com/pricing",
+            "sourceIds": [
+              "PA-S1"
+            ]
+          },
+          {
+            "company": "NovaDesk",
+            "name": "Enterprise",
+            "priceType": "quote",
+            "amount": null,
+            "currency": null,
+            "interval": null,
+            "unit": null,
+            "annualBillingRequired": null,
+            "limits": [],
+            "features": [
+              "SSO",
+              "Success manager"
+            ],
+            "valueProposition": null,
+            "observedDate": "2026-12-01",
+            "sourceUrl": "https://novadesk.example.com/pricing",
+            "sourceIds": [
+              "PA-S1"
+            ]
+          }
+        ],
+        "competitorPlans": [
+          {
+            "company": "HelpHarbor",
+            "name": "Team",
+            "priceType": "published",
+            "amount": 29,
+            "currency": "USD",
+            "interval": "month",
+            "unit": "per_user",
+            "annualBillingRequired": true,
+            "limits": [],
+            "features": [
+              "Ticketing"
+            ],
+            "valueProposition": null,
+            "observedDate": "2026-12-01",
+            "sourceUrl": "https://helpharbor.example.com/pricing",
+            "sourceIds": [
+              "PA-S2"
+            ]
+          },
+          {
+            "company": "TicketLoom",
+            "name": "Standard",
+            "priceType": "published",
+            "amount": 39,
+            "currency": "USD",
+            "interval": "month",
+            "unit": "per_user",
+            "annualBillingRequired": true,
+            "limits": [],
+            "features": [
+              "Workflows"
+            ],
+            "valueProposition": null,
+            "observedDate": "2026-12-01",
+            "sourceUrl": "https://ticketloom.example.com/pricing",
+            "sourceIds": [
+              "PA-S3"
+            ]
+          },
+          {
+            "company": "ReplyNest",
+            "name": "Basic",
+            "priceType": "published",
+            "amount": 15,
+            "currency": "USD",
+            "interval": "month",
+            "unit": "per_user",
+            "annualBillingRequired": true,
+            "limits": [],
+            "features": [
+              "Shared inbox"
+            ],
+            "valueProposition": null,
+            "observedDate": "2026-12-01",
+            "sourceUrl": "https://replynest.example.com/pricing",
+            "sourceIds": [
+              "PA-S4"
+            ]
+          },
+          {
+            "company": "ChatAnchor",
+            "name": "Business",
+            "priceType": "published",
+            "amount": 99,
+            "currency": "USD",
+            "interval": "month",
+            "unit": "flat",
+            "annualBillingRequired": false,
+            "limits": [],
+            "features": [
+              "Live chat"
+            ],
+            "valueProposition": null,
+            "observedDate": "2026-12-01",
+            "sourceUrl": "https://chatanchor.example.com/pricing",
+            "sourceIds": [
+              "PA-S5"
+            ]
+          },
+          {
+            "company": "InboxOrchard",
+            "name": "Teams",
+            "priceType": "unavailable",
+            "amount": null,
+            "currency": null,
+            "interval": null,
+            "unit": null,
+            "annualBillingRequired": null,
+            "limits": [],
+            "features": [],
+            "valueProposition": null,
+            "observedDate": "2026-12-01",
+            "sourceUrl": "https://inboxorchard.example.com/pricing",
+            "sourceIds": [
+              "PA-S6"
+            ]
+          }
+        ],
+        "featureComparison": {
+          "plans": [
+            "Free",
+            "Starter",
+            "Growth",
+            "Enterprise"
+          ],
+          "rows": [
+            {
+              "feature": "Shared inbox",
+              "values": [
+                "Yes",
+                "Yes",
+                "Yes",
+                "Yes"
+              ]
+            },
+            {
+              "feature": "Knowledge base",
+              "values": [
+                "No",
+                "Yes",
+                "Yes",
+                "Yes"
+              ]
+            },
+            {
+              "feature": "Live chat",
+              "values": [
+                "No",
+                "No",
+                "Yes",
+                "Yes"
+              ]
+            },
+            {
+              "feature": "SSO",
+              "values": [
+                "No",
+                "No",
+                "No",
+                "Yes"
+              ]
+            }
+          ]
+        },
+        "observations": [
+          {
+            "title": "Entry price sits mid-market",
+            "description": "Starter is above ReplyNest and below HelpHarbor on the same per-user, annual basis.",
+            "sourceIds": [
+              "PA-S1",
+              "PA-S2",
+              "PA-S4"
+            ]
+          }
+        ],
+        "upsell": [
+          "Prompt Starter teams to Growth when they enable chat"
+        ],
+        "crossSell": [
+          "Guided migration service"
+        ],
+        "monetizationGaps": [
+          "No paid add-ons",
+          "No agency plan"
+        ],
+        "pageImprovements": [
+          "Show annual and monthly toggle",
+          "State Enterprise starting conditions",
+          "Add plan FAQ"
+        ],
+        "experiments": [
+          {
+            "name": "Recommended plan highlight",
+            "hypothesis": "Highlighting Growth raises its share of trials.",
+            "design": "Split pricing page traffic for four weeks.",
+            "metric": "Growth plan selection rate"
+          },
+          {
+            "name": "Agency bundle",
+            "hypothesis": "Agencies prefer pooled seats.",
+            "design": "Offer to five agencies.",
+            "metric": "Accounts activated"
+          }
+        ],
+        "packaging": [
+          "Add an AI drafting add-on",
+          "Create an agency bundle"
+        ]
+      }
+    }
+  },
+  "summary": {
+    "schemaVersion": "1.0",
+    "reportId": "demo-novadesk",
+    "executiveSummary": "NovaDesk (fictional) has a clear strength — teams can set it up in a day — that its marketing barely uses. The fastest gains are sharper positioning, comparison content and a clearer pricing page. Longer-term growth depends on integrations and AI-assisted replies.",
+    "topInsights": [
+      {
+        "title": "Setup speed is the wedge",
+        "description": "Praised by users and unclaimed by competitors.",
+        "sourceIds": [
+          "BA-S4",
+          "CR-S1"
+        ]
+      },
+      {
+        "title": "Evaluation content is missing",
+        "description": "No comparison pages for buyers.",
+        "sourceIds": [
+          "SEO-S2"
+        ]
+      },
+      {
+        "title": "AI is becoming expected",
+        "description": "Several rivals advertise AI drafting.",
+        "sourceIds": [
+          "CR-S1",
+          "CR-S2"
+        ]
+      },
+      {
+        "title": "Integrations cap expansion",
+        "description": "Reviewers ask for more connectors.",
+        "sourceIds": [
+          "BA-S4"
+        ]
+      },
+      {
+        "title": "Pricing needs clarity",
+        "description": "Plan differences are hard to scan.",
+        "sourceIds": [
+          "PA-S1"
+        ]
+      }
+    ],
+    "topOpportunities": [
+      {
+        "title": "Own 'live in a day'",
+        "description": "Make it the headline and prove it.",
+        "recommendationIds": [
+          "BA-R1",
+          "SEO-R1"
+        ]
+      },
+      {
+        "title": "Capture comparison demand",
+        "description": "Publish honest comparison pages.",
+        "recommendationIds": [
+          "CR-R1"
+        ]
+      },
+      {
+        "title": "Clarify pricing",
+        "description": "Table, recommended plan, FAQ.",
+        "recommendationIds": [
+          "PA-R1"
+        ]
+      },
+      {
+        "title": "Assisted replies",
+        "description": "Human-approved AI drafts.",
+        "recommendationIds": [
+          "BA-R3",
+          "PA-R2"
+        ]
+      },
+      {
+        "title": "Unblock mid-market",
+        "description": "Ship key integrations.",
+        "recommendationIds": [
+          "BA-R2"
+        ]
+      }
+    ],
+    "criticalWeaknesses": [
+      {
+        "title": "Few integrations",
+        "description": "Blocks larger teams.",
+        "sourceIds": [
+          "BA-S4"
+        ]
+      },
+      {
+        "title": "Search presence is weak on category terms",
+        "description": "Title and content do not name the category.",
+        "sourceIds": [
+          "BA-S1"
+        ]
+      }
+    ],
+    "nextActions": [
+      "Rewrite homepage title and hero",
+      "Start the first comparison page",
+      "Redesign the pricing table",
+      "Instrument trial activation"
+    ],
+    "conflicts": [
+      {
+        "topic": "How simple should NovaDesk stay?",
+        "description": "Integration demand pulls toward complexity while positioning relies on simplicity.",
+        "resolution": "Add integrations as optional one-click connectors, outside the default setup."
+      }
+    ],
+    "limitations": [
+      "This is a fictional demonstration report."
+    ],
+    "roadmap": {
+      "day30": [],
+      "day60": [],
+      "day90": []
+    }
+  }
+}

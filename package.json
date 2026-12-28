@@ -1,0 +1,49 @@
+{
+  "name": "marketlens-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs dev",
+    "build": "next build",
+    "start": "node scripts/serve.mjs start",
+    "lint": "eslint .",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "seed-demo": "tsx scripts/seed-demo.ts",
+    "validate-reports": "tsx scripts/validate-reports.ts",
+    "schemas:generate": "tsx scripts/generate-schemas.ts",
+    "research:init": "tsx scripts/research-init.ts",
+    "research:status": "tsx scripts/research-status.ts",
+    "research:validate": "tsx scripts/research-validate.ts",
+    "research:consolidate": "tsx scripts/research-consolidate.ts"
+  },
+  "dependencies": {
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "geist": "^1.10.0",
+    "lucide-react": "^1.96.0",
+    "motion": "^15.0.3",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3",
+    "tailwind-merge": "^3.7.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "tailwindcss": "^4.3.5",
+    "@tailwindcss/postcss": "^4.3.5",
+    "eslint": "^9",
+    "eslint-config-next": "^16.5.3",
+    "vitest": "^4",
+    "vite": "^7",
+    "@playwright/test": "^1.66.1",
+    "tsx": "^4.23.16",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19"
+  }
+}

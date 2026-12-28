@@ -1,0 +1,54 @@
+{
+  "reportId": "demo-novadesk",
+  "state": "completed",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "updatedAt": "2026-12-01T09:00:00.000Z",
+  "agents": {
+    "business-analyst": {
+      "state": "completed",
+      "dispatchedAt": null,
+      "outputReceivedAt": null,
+      "completedAt": null,
+      "attempts": 0,
+      "error": null
+    },
+    "competitor-researcher": {
+      "state": "completed",
+      "dispatchedAt": null,
+      "outputReceivedAt": null,
+      "completedAt": null,
+      "attempts": 0,
+      "error": null
+    },
+    "seo-analyst": {
+      "state": "completed",
+      "dispatchedAt": null,
+      "outputReceivedAt": null,
+      "completedAt": null,
+      "attempts": 0,
+      "error": null
+    },
+    "marketing-strategist": {
+      "state": "completed",
+      "dispatchedAt": null,
+      "outputReceivedAt": null,
+      "completedAt": null,
+      "attempts": 0,
+      "error": null
+    },
+    "pricing-analyst": {
+      "state": "completed",
+      "dispatchedAt": null,
+      "outputReceivedAt": null,
+      "completedAt": null,
+      "attempts": 0,
+      "error": null
+    }
+  },
+  "events": [
+    {
+      "at": "2026-12-01T09:00:00.000Z",
+      "message": "Demo data seeded (no agents were run)"
+    }
+  ]
+}

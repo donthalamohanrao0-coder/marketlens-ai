@@ -1,0 +1,482 @@
+{
+  "schemaVersion": "1.0",
+  "reportId": "demo-novadesk",
+  "agentName": "pricing-analyst",
+  "businessName": "NovaDesk",
+  "website": "https://novadesk.example.com/",
+  "researchDate": "2026-12-01T09:00:00.000Z",
+  "status": "completed",
+  "sources": [
+    {
+      "id": "PA-S1",
+      "title": "NovaDesk pricing",
+      "url": "https://novadesk.example.com/pricing",
+      "publisher": "novadesk.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "pricing page (fictional)",
+      "summary": "Free, Starter, Growth and Enterprise tiers."
+    },
+    {
+      "id": "PA-S2",
+      "title": "helpharbor pricing",
+      "url": "https://helpharbor.example.com/pricing",
+      "publisher": "helpharbor.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "pricing page (fictional)",
+      "summary": "Fictional sample pricing."
+    },
+    {
+      "id": "PA-S3",
+      "title": "ticketloom pricing",
+      "url": "https://ticketloom.example.com/pricing",
+      "publisher": "ticketloom.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "pricing page (fictional)",
+      "summary": "Fictional sample pricing."
+    },
+    {
+      "id": "PA-S4",
+      "title": "replynest pricing",
+      "url": "https://replynest.example.com/pricing",
+      "publisher": "replynest.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "pricing page (fictional)",
+      "summary": "Fictional sample pricing."
+    },
+    {
+      "id": "PA-S5",
+      "title": "chatanchor pricing",
+      "url": "https://chatanchor.example.com/pricing",
+      "publisher": "chatanchor.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "pricing page (fictional)",
+      "summary": "Fictional sample pricing."
+    },
+    {
+      "id": "PA-S6",
+      "title": "inboxorchard pricing",
+      "url": "https://inboxorchard.example.com/pricing",
+      "publisher": "inboxorchard.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "pricing page (fictional)",
+      "summary": "Fictional sample pricing."
+    }
+  ],
+  "findings": [
+    {
+      "id": "PA-F1",
+      "title": "Annual billing gives a discount",
+      "description": "Starter is $19 billed annually or $24 monthly.",
+      "classification": "Verified fact",
+      "confidence": "High",
+      "sourceIds": [
+        "PA-S1"
+      ]
+    },
+    {
+      "id": "PA-F2",
+      "title": "Enterprise is quote-only",
+      "description": "No public Enterprise price.",
+      "classification": "Verified fact",
+      "confidence": "High",
+      "sourceIds": [
+        "PA-S1"
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "PA-R1",
+      "title": "Make plan differences scannable",
+      "description": "Add a comparison table and a recommended plan.",
+      "rationale": "Buyers cannot quickly see what Growth adds.",
+      "problem": "Buyers cannot quickly see what Growth adds.",
+      "category": "pricing",
+      "priority": "High",
+      "impact": "Medium",
+      "effort": "Low",
+      "steps": [
+        "List differences",
+        "Design table",
+        "Add FAQ"
+      ],
+      "owner": "Product Marketing",
+      "horizon": 30,
+      "successMeasure": "Pricing page to trial rate",
+      "dependencies": [],
+      "sourceIds": [
+        "PA-S1"
+      ]
+    },
+    {
+      "id": "PA-R2",
+      "title": "Test an AI drafting add-on",
+      "description": "Offer drafting as a per-user add-on.",
+      "rationale": "No route to earn more from heavy users.",
+      "problem": "No route to earn more from heavy users.",
+      "category": "pricing",
+      "priority": "Medium",
+      "impact": "High",
+      "effort": "Medium",
+      "steps": [
+        "Survey customers",
+        "Pilot with ten accounts",
+        "Set price from results"
+      ],
+      "owner": "Founder",
+      "horizon": 90,
+      "successMeasure": "Add-on attach rate",
+      "dependencies": [
+        "BA-R3"
+      ],
+      "sourceIds": [
+        "PA-S1",
+        "PA-S2"
+      ]
+    }
+  ],
+  "limitations": [
+    "Demo report — fictional sample data. Nothing here was researched.",
+    "All prices are invented for demonstration."
+  ],
+  "data": {
+    "model": "Per-user subscription with a free tier and quote-based Enterprise",
+    "transparency": {
+      "level": "partial",
+      "notes": "Self-serve tiers are public; Enterprise requires contact."
+    },
+    "freePlan": true,
+    "freeTrial": "14 days on Growth",
+    "enterprise": "Custom quote",
+    "plans": [
+      {
+        "company": "NovaDesk",
+        "name": "Free",
+        "priceType": "free",
+        "amount": 0,
+        "currency": "USD",
+        "interval": "month",
+        "unit": "per_user",
+        "annualBillingRequired": null,
+        "limits": [
+          "2 users",
+          "1 mailbox"
+        ],
+        "features": [
+          "Shared inbox"
+        ],
+        "valueProposition": null,
+        "observedDate": "2026-12-01",
+        "sourceUrl": "https://novadesk.example.com/pricing",
+        "sourceIds": [
+          "PA-S1"
+        ]
+      },
+      {
+        "company": "NovaDesk",
+        "name": "Starter (annual)",
+        "priceType": "published",
+        "amount": 19,
+        "currency": "USD",
+        "interval": "month",
+        "unit": "per_user",
+        "annualBillingRequired": true,
+        "limits": [
+          "3 mailboxes"
+        ],
+        "features": [
+          "Shared inbox",
+          "Knowledge base"
+        ],
+        "valueProposition": null,
+        "observedDate": "2026-12-01",
+        "sourceUrl": "https://novadesk.example.com/pricing",
+        "sourceIds": [
+          "PA-S1"
+        ]
+      },
+      {
+        "company": "NovaDesk",
+        "name": "Starter (monthly)",
+        "priceType": "published",
+        "amount": 24,
+        "currency": "USD",
+        "interval": "month",
+        "unit": "per_user",
+        "annualBillingRequired": false,
+        "limits": [
+          "3 mailboxes"
+        ],
+        "features": [
+          "Shared inbox",
+          "Knowledge base"
+        ],
+        "valueProposition": null,
+        "observedDate": "2026-12-01",
+        "sourceUrl": "https://novadesk.example.com/pricing",
+        "sourceIds": [
+          "PA-S1"
+        ]
+      },
+      {
+        "company": "NovaDesk",
+        "name": "Growth (annual)",
+        "priceType": "published",
+        "amount": 49,
+        "currency": "USD",
+        "interval": "month",
+        "unit": "per_user",
+        "annualBillingRequired": true,
+        "limits": [
+          "Unlimited mailboxes"
+        ],
+        "features": [
+          "Chat widget",
+          "Reports",
+          "Automations"
+        ],
+        "valueProposition": null,
+        "observedDate": "2026-12-01",
+        "sourceUrl": "https://novadesk.example.com/pricing",
+        "sourceIds": [
+          "PA-S1"
+        ]
+      },
+      {
+        "company": "NovaDesk",
+        "name": "Growth (monthly)",
+        "priceType": "published",
+        "amount": 59,
+        "currency": "USD",
+        "interval": "month",
+        "unit": "per_user",
+        "annualBillingRequired": false,
+        "limits": [
+          "Unlimited mailboxes"
+        ],
+        "features": [
+          "Chat widget",
+          "Reports",
+          "Automations"
+        ],
+        "valueProposition": null,
+        "observedDate": "2026-12-01",
+        "sourceUrl": "https://novadesk.example.com/pricing",
+        "sourceIds": [
+          "PA-S1"
+        ]
+      },
+      {
+        "company": "NovaDesk",
+        "name": "Enterprise",
+        "priceType": "quote",
+        "amount": null,
+        "currency": null,
+        "interval": null,
+        "unit": null,
+        "annualBillingRequired": null,
+        "limits": [],
+        "features": [
+          "SSO",
+          "Success manager"
+        ],
+        "valueProposition": null,
+        "observedDate": "2026-12-01",
+        "sourceUrl": "https://novadesk.example.com/pricing",
+        "sourceIds": [
+          "PA-S1"
+        ]
+      }
+    ],
+    "competitorPlans": [
+      {
+        "company": "HelpHarbor",
+        "name": "Team",
+        "priceType": "published",
+        "amount": 29,
+        "currency": "USD",
+        "interval": "month",
+        "unit": "per_user",
+        "annualBillingRequired": true,
+        "limits": [],
+        "features": [
+          "Ticketing"
+        ],
+        "valueProposition": null,
+        "observedDate": "2026-12-01",
+        "sourceUrl": "https://helpharbor.example.com/pricing",
+        "sourceIds": [
+          "PA-S2"
+        ]
+      },
+      {
+        "company": "TicketLoom",
+        "name": "Standard",
+        "priceType": "published",
+        "amount": 39,
+        "currency": "USD",
+        "interval": "month",
+        "unit": "per_user",
+        "annualBillingRequired": true,
+        "limits": [],
+        "features": [
+          "Workflows"
+        ],
+        "valueProposition": null,
+        "observedDate": "2026-12-01",
+        "sourceUrl": "https://ticketloom.example.com/pricing",
+        "sourceIds": [
+          "PA-S3"
+        ]
+      },
+      {
+        "company": "ReplyNest",
+        "name": "Basic",
+        "priceType": "published",
+        "amount": 15,
+        "currency": "USD",
+        "interval": "month",
+        "unit": "per_user",
+        "annualBillingRequired": true,
+        "limits": [],
+        "features": [
+          "Shared inbox"
+        ],
+        "valueProposition": null,
+        "observedDate": "2026-12-01",
+        "sourceUrl": "https://replynest.example.com/pricing",
+        "sourceIds": [
+          "PA-S4"
+        ]
+      },
+      {
+        "company": "ChatAnchor",
+        "name": "Business",
+        "priceType": "published",
+        "amount": 99,
+        "currency": "USD",
+        "interval": "month",
+        "unit": "flat",
+        "annualBillingRequired": false,
+        "limits": [],
+        "features": [
+          "Live chat"
+        ],
+        "valueProposition": null,
+        "observedDate": "2026-12-01",
+        "sourceUrl": "https://chatanchor.example.com/pricing",
+        "sourceIds": [
+          "PA-S5"
+        ]
+      },
+      {
+        "company": "InboxOrchard",
+        "name": "Teams",
+        "priceType": "unavailable",
+        "amount": null,
+        "currency": null,
+        "interval": null,
+        "unit": null,
+        "annualBillingRequired": null,
+        "limits": [],
+        "features": [],
+        "valueProposition": null,
+        "observedDate": "2026-12-01",
+        "sourceUrl": "https://inboxorchard.example.com/pricing",
+        "sourceIds": [
+          "PA-S6"
+        ]
+      }
+    ],
+    "featureComparison": {
+      "plans": [
+        "Free",
+        "Starter",
+        "Growth",
+        "Enterprise"
+      ],
+      "rows": [
+        {
+          "feature": "Shared inbox",
+          "values": [
+            "Yes",
+            "Yes",
+            "Yes",
+            "Yes"
+          ]
+        },
+        {
+          "feature": "Knowledge base",
+          "values": [
+            "No",
+            "Yes",
+            "Yes",
+            "Yes"
+          ]
+        },
+        {
+          "feature": "Live chat",
+          "values": [
+            "No",
+            "No",
+            "Yes",
+            "Yes"
+          ]
+        },
+        {
+          "feature": "SSO",
+          "values": [
+            "No",
+            "No",
+            "No",
+            "Yes"
+          ]
+        }
+      ]
+    },
+    "observations": [
+      {
+        "title": "Entry price sits mid-market",
+        "description": "Starter is above ReplyNest and below HelpHarbor on the same per-user, annual basis.",
+        "sourceIds": [
+          "PA-S1",
+          "PA-S2",
+          "PA-S4"
+        ]
+      }
+    ],
+    "upsell": [
+      "Prompt Starter teams to Growth when they enable chat"
+    ],
+    "crossSell": [
+      "Guided migration service"
+    ],
+    "monetizationGaps": [
+      "No paid add-ons",
+      "No agency plan"
+    ],
+    "pageImprovements": [
+      "Show annual and monthly toggle",
+      "State Enterprise starting conditions",
+      "Add plan FAQ"
+    ],
+    "experiments": [
+      {
+        "name": "Recommended plan highlight",
+        "hypothesis": "Highlighting Growth raises its share of trials.",
+        "design": "Split pricing page traffic for four weeks.",
+        "metric": "Growth plan selection rate"
+      },
+      {
+        "name": "Agency bundle",
+        "hypothesis": "Agencies prefer pooled seats.",
+        "design": "Offer to five agencies.",
+        "metric": "Accounts activated"
+      }
+    ],
+    "packaging": [
+      "Add an AI drafting add-on",
+      "Create an agency bundle"
+    ]
+  }
+}

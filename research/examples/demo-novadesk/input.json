@@ -1,0 +1,10 @@
+{
+  "reportId": "demo-novadesk",
+  "createdAt": "2026-12-01T09:00:00.000Z",
+  "url": "https://novadesk.example.com/",
+  "businessName": "NovaDesk",
+  "market": "United States",
+  "industry": "B2B SaaS customer support",
+  "objective": "Complete business analysis",
+  "context": "Demo report with fictional sample data."
+}

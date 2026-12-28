@@ -1,0 +1,537 @@
+{
+  "schemaVersion": "1.0",
+  "reportId": "demo-novadesk",
+  "agentName": "marketing-strategist",
+  "businessName": "NovaDesk",
+  "website": "https://novadesk.example.com/",
+  "researchDate": "2026-12-01T09:00:00.000Z",
+  "status": "completed",
+  "sources": [
+    {
+      "id": "MS-S1",
+      "title": "NovaDesk homepage",
+      "url": "https://novadesk.example.com/",
+      "publisher": "novadesk.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "official website (fictional)",
+      "summary": "Messaging centres on 'support made simple'."
+    },
+    {
+      "id": "MS-S2",
+      "title": "NovaDesk blog",
+      "url": "https://novadesk.example.com/blog",
+      "publisher": "novadesk.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "official website (fictional)",
+      "summary": "Occasional posts; no email capture observed."
+    }
+  ],
+  "findings": [
+    {
+      "id": "MS-F1",
+      "title": "Messaging is generic",
+      "description": "'Support made simple' does not distinguish from rivals.",
+      "classification": "Analytical inference",
+      "confidence": "Medium",
+      "sourceIds": [
+        "MS-S1"
+      ]
+    },
+    {
+      "id": "MS-F2",
+      "title": "No email capture on the blog",
+      "description": "Readers have no next step besides a trial.",
+      "classification": "Verified fact",
+      "confidence": "High",
+      "sourceIds": [
+        "MS-S2"
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "MS-R1",
+      "title": "Add a lead magnet and nurture sequence",
+      "description": "Offer a support inbox checklist with a five-email sequence.",
+      "rationale": "Visitors who are not ready to trial are lost.",
+      "problem": "Visitors who are not ready to trial are lost.",
+      "category": "marketing",
+      "priority": "High",
+      "impact": "Medium",
+      "effort": "Low",
+      "steps": [
+        "Write checklist",
+        "Add form",
+        "Automate sequence"
+      ],
+      "owner": "Marketing Lead",
+      "horizon": 30,
+      "successMeasure": "Email signups per week",
+      "dependencies": [],
+      "sourceIds": [
+        "MS-S2"
+      ]
+    },
+    {
+      "id": "MS-R2",
+      "title": "Launch a customer referral programme",
+      "description": "Give account credit to both sides.",
+      "rationale": "Happy customers have no reason to refer.",
+      "problem": "Happy customers have no reason to refer.",
+      "category": "marketing",
+      "priority": "Low",
+      "impact": "Medium",
+      "effort": "Medium",
+      "steps": [
+        "Define reward",
+        "Add in-app prompt"
+      ],
+      "owner": "Growth Lead",
+      "horizon": 90,
+      "successMeasure": "Referred trials",
+      "dependencies": [],
+      "sourceIds": []
+    },
+    {
+      "id": "MS-R3",
+      "title": "Qualify inbound demo requests automatically",
+      "description": "Score form answers and route large accounts to sales.",
+      "rationale": "Founders spend time on poor-fit leads.",
+      "problem": "Founders spend time on poor-fit leads.",
+      "category": "ai_automation",
+      "priority": "Medium",
+      "impact": "Medium",
+      "effort": "Low",
+      "steps": [
+        "Define fit rules",
+        "Connect form to CRM",
+        "Review weekly"
+      ],
+      "owner": "Revenue Operations",
+      "horizon": 60,
+      "successMeasure": "Time to first sales reply",
+      "dependencies": [],
+      "sourceIds": []
+    }
+  ],
+  "limitations": [
+    "Demo report — fictional sample data. Nothing here was researched.",
+    "No ad spend, conversion rate or acquisition cost is assumed."
+  ],
+  "data": {
+    "overview": "Lead with the one-day setup promise, capture evaluation-stage demand with comparison content, and nurture visitors who are not ready to trial.",
+    "positioning": "Current messaging says simple. Recommended: the help desk a small team finishes setting up today.",
+    "observations": [
+      {
+        "title": "Homepage promise is broad",
+        "description": "Simplicity is claimed without proof.",
+        "sourceIds": [
+          "MS-S1"
+        ]
+      },
+      {
+        "title": "Content is product news",
+        "description": "Little content answers buyer questions.",
+        "sourceIds": [
+          "MS-S2"
+        ]
+      }
+    ],
+    "channels": [
+      {
+        "name": "Search content",
+        "objective": "Capture evaluation demand",
+        "audience": "Support leads",
+        "steps": [
+          "Publish comparison pages",
+          "Build a topic cluster"
+        ],
+        "resources": [
+          "Writer",
+          "Product input"
+        ],
+        "impact": "High",
+        "difficulty": "Medium",
+        "priority": "High",
+        "measurement": "Organic trials"
+      },
+      {
+        "name": "Review sites",
+        "objective": "Build trust during evaluation",
+        "audience": "Buyers comparing tools",
+        "steps": [
+          "Ask happy customers for reviews",
+          "Answer every review"
+        ],
+        "resources": [
+          "Customer success time"
+        ],
+        "impact": "Medium",
+        "difficulty": "Low",
+        "priority": "Medium",
+        "measurement": "New reviews per month"
+      },
+      {
+        "name": "Agency partnerships",
+        "objective": "Reach many end accounts",
+        "audience": "Support and dev agencies",
+        "steps": [
+          "Create partner terms",
+          "Recruit five pilots"
+        ],
+        "resources": [
+          "Partner owner"
+        ],
+        "impact": "Medium",
+        "difficulty": "High",
+        "priority": "Low",
+        "measurement": "Partner-sourced accounts"
+      }
+    ],
+    "funnel": [
+      {
+        "stage": "Awareness",
+        "goal": "Be found for shared inbox problems",
+        "tactics": [
+          "Search content",
+          "LinkedIn posts"
+        ],
+        "kpis": [
+          "Qualified visits"
+        ]
+      },
+      {
+        "stage": "Consideration",
+        "goal": "Show fit quickly",
+        "tactics": [
+          "Comparison pages",
+          "Two-minute tour"
+        ],
+        "kpis": [
+          "Tour completions"
+        ]
+      },
+      {
+        "stage": "Conversion",
+        "goal": "Start and finish setup",
+        "tactics": [
+          "Guided trial"
+        ],
+        "kpis": [
+          "Trial activation rate"
+        ]
+      },
+      {
+        "stage": "Retention",
+        "goal": "Expand usage",
+        "tactics": [
+          "Health reviews",
+          "Feature emails"
+        ],
+        "kpis": [
+          "Seat expansion"
+        ]
+      }
+    ],
+    "campaigns": [
+      {
+        "name": "Live in a Day challenge",
+        "objective": "Drive trials",
+        "audience": "Small SaaS teams",
+        "steps": [
+          "Create landing page",
+          "Promote on LinkedIn and email"
+        ],
+        "resources": [
+          "Landing page",
+          "Design"
+        ],
+        "impact": "High",
+        "difficulty": "Low",
+        "priority": "High",
+        "measurement": "Campaign trial signups"
+      },
+      {
+        "name": "Goodbye Shared Password",
+        "objective": "Drive trials",
+        "audience": "Small SaaS teams",
+        "steps": [
+          "Create landing page",
+          "Promote on LinkedIn and email"
+        ],
+        "resources": [
+          "Landing page",
+          "Design"
+        ],
+        "impact": "High",
+        "difficulty": "Low",
+        "priority": "High",
+        "measurement": "Campaign trial signups"
+      },
+      {
+        "name": "Founder Handoff Week",
+        "objective": "Drive evaluation",
+        "audience": "Small SaaS teams",
+        "steps": [
+          "Create landing page",
+          "Promote on LinkedIn and email"
+        ],
+        "resources": [
+          "Landing page",
+          "Design"
+        ],
+        "impact": "Medium",
+        "difficulty": "Low",
+        "priority": "Medium",
+        "measurement": "Campaign trial signups"
+      },
+      {
+        "name": "Switch Without the Weekend",
+        "objective": "Drive evaluation",
+        "audience": "Small SaaS teams",
+        "steps": [
+          "Create landing page",
+          "Promote on LinkedIn and email"
+        ],
+        "resources": [
+          "Landing page",
+          "Design"
+        ],
+        "impact": "Medium",
+        "difficulty": "Medium",
+        "priority": "Medium",
+        "measurement": "Campaign trial signups"
+      },
+      {
+        "name": "Answer Once",
+        "objective": "Drive evaluation",
+        "audience": "Small SaaS teams",
+        "steps": [
+          "Create landing page",
+          "Promote on LinkedIn and email"
+        ],
+        "resources": [
+          "Landing page",
+          "Design"
+        ],
+        "impact": "Medium",
+        "difficulty": "Low",
+        "priority": "Medium",
+        "measurement": "Campaign trial signups"
+      }
+    ],
+    "socialIdeas": [
+      {
+        "title": "Before and after of a messy inbox",
+        "platform": "LinkedIn",
+        "format": "Post",
+        "hook": "Before and after of a messy inbox: what small support teams get wrong"
+      },
+      {
+        "title": "60-second setup clip",
+        "platform": "LinkedIn",
+        "format": "Post",
+        "hook": "60-second setup clip: what small support teams get wrong"
+      },
+      {
+        "title": "Support reply teardown",
+        "platform": "YouTube Shorts",
+        "format": "Short video",
+        "hook": "Support reply teardown: what small support teams get wrong"
+      },
+      {
+        "title": "Founder handoff story",
+        "platform": "LinkedIn",
+        "format": "Post",
+        "hook": "Founder handoff story: what small support teams get wrong"
+      },
+      {
+        "title": "Checklist carousel",
+        "platform": "LinkedIn",
+        "format": "Post",
+        "hook": "Checklist carousel: what small support teams get wrong"
+      },
+      {
+        "title": "Myth: you need a big help desk",
+        "platform": "YouTube Shorts",
+        "format": "Short video",
+        "hook": "Myth: you need a big help desk: what small support teams get wrong"
+      },
+      {
+        "title": "Customer question of the week",
+        "platform": "LinkedIn",
+        "format": "Post",
+        "hook": "Customer question of the week: what small support teams get wrong"
+      },
+      {
+        "title": "First response time explainer",
+        "platform": "LinkedIn",
+        "format": "Post",
+        "hook": "First response time explainer: what small support teams get wrong"
+      },
+      {
+        "title": "Behind the roadmap",
+        "platform": "YouTube Shorts",
+        "format": "Short video",
+        "hook": "Behind the roadmap: what small support teams get wrong"
+      },
+      {
+        "title": "Agency workflow tour",
+        "platform": "LinkedIn",
+        "format": "Post",
+        "hook": "Agency workflow tour: what small support teams get wrong"
+      }
+    ],
+    "adConcepts": [
+      {
+        "title": "Duplicate replies",
+        "headline": "Two people. One customer. Oops.",
+        "body": "NovaDesk gives your team one clear queue for every customer question.",
+        "audience": "B2B SaaS support leads",
+        "channel": "LinkedIn"
+      },
+      {
+        "title": "One day",
+        "headline": "Your help desk, live by tonight",
+        "body": "NovaDesk gives your team one clear queue for every customer question.",
+        "audience": "B2B SaaS support leads",
+        "channel": "LinkedIn"
+      },
+      {
+        "title": "Founder handoff",
+        "headline": "Get support out of your inbox",
+        "body": "NovaDesk gives your team one clear queue for every customer question.",
+        "audience": "B2B SaaS support leads",
+        "channel": "LinkedIn"
+      },
+      {
+        "title": "Plain pricing",
+        "headline": "One seat price, no surprises",
+        "body": "NovaDesk gives your team one clear queue for every customer question.",
+        "audience": "B2B SaaS support leads",
+        "channel": "LinkedIn"
+      },
+      {
+        "title": "Migration",
+        "headline": "Switch help desks without losing history",
+        "body": "NovaDesk gives your team one clear queue for every customer question.",
+        "audience": "B2B SaaS support leads",
+        "channel": "LinkedIn"
+      }
+    ],
+    "leadMagnets": [
+      {
+        "title": "Support inbox checklist",
+        "description": "Twenty checks before adding a second support person."
+      },
+      {
+        "title": "First-reply calculator",
+        "description": "Estimate backlog from your own numbers."
+      },
+      {
+        "title": "Help article templates",
+        "description": "Ten ready-to-edit article outlines."
+      }
+    ],
+    "emailCampaigns": [
+      {
+        "name": "Welcome",
+        "subject": "Your first 10 minutes",
+        "purpose": "Activate",
+        "audience": "Trial and customer contacts"
+      },
+      {
+        "name": "Stalled setup",
+        "subject": "Stuck on the mailbox step?",
+        "purpose": "Recover",
+        "audience": "Trial and customer contacts"
+      },
+      {
+        "name": "Proof",
+        "subject": "How a four-person team runs support",
+        "purpose": "Convert",
+        "audience": "Trial and customer contacts"
+      },
+      {
+        "name": "Expansion",
+        "subject": "Add chat in two clicks",
+        "purpose": "Expand",
+        "audience": "Trial and customer contacts"
+      },
+      {
+        "name": "Win-back",
+        "subject": "What changed since you left",
+        "purpose": "Reactivate",
+        "audience": "Trial and customer contacts"
+      }
+    ],
+    "landingPage": [
+      {
+        "name": "Show the setup timeline above the fold",
+        "objective": "Raise trial starts",
+        "audience": "New visitors",
+        "steps": [
+          "Add three-step visual",
+          "A/B test headline"
+        ],
+        "resources": [
+          "Designer"
+        ],
+        "impact": "High",
+        "difficulty": "Low",
+        "priority": "High",
+        "measurement": "Visit-to-trial rate"
+      }
+    ],
+    "kpis": [
+      {
+        "name": "Activation rate",
+        "definition": "Trials that send a first reply within 48 hours ÷ all trials"
+      },
+      {
+        "name": "Qualified trials",
+        "definition": "Trials from companies matching the target profile"
+      }
+    ],
+    "automations": [
+      {
+        "title": "Trial nudges",
+        "description": "Email based on the incomplete setup step.",
+        "problem": "Stalled onboarding"
+      },
+      {
+        "title": "Knowledge base assistant",
+        "description": "Suggest articles before a ticket is sent.",
+        "problem": "Repeat questions"
+      }
+    ],
+    "plan": [
+      {
+        "period": "Days 1–7",
+        "actions": [
+          "Rewrite hero message",
+          "Instrument activation"
+        ]
+      },
+      {
+        "period": "Days 8–14",
+        "actions": [
+          "Publish checklist and form"
+        ]
+      },
+      {
+        "period": "Days 15–21",
+        "actions": [
+          "Run Live in a Day campaign"
+        ]
+      },
+      {
+        "period": "Days 22–30",
+        "actions": [
+          "Review results",
+          "Choose next channel"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "schemaVersion": "1.0",
+  "reportId": "demo-novadesk",
+  "executiveSummary": "NovaDesk (fictional) has a clear strength — teams can set it up in a day — that its marketing barely uses. The fastest gains are sharper positioning, comparison content and a clearer pricing page. Longer-term growth depends on integrations and AI-assisted replies.",
+  "topInsights": [
+    {
+      "title": "Setup speed is the wedge",
+      "description": "Praised by users and unclaimed by competitors.",
+      "sourceIds": [
+        "BA-S4",
+        "CR-S1"
+      ]
+    },
+    {
+      "title": "Evaluation content is missing",
+      "description": "No comparison pages for buyers.",
+      "sourceIds": [
+        "SEO-S2"
+      ]
+    },
+    {
+      "title": "AI is becoming expected",
+      "description": "Several rivals advertise AI drafting.",
+      "sourceIds": [
+        "CR-S1",
+        "CR-S2"
+      ]
+    },
+    {
+      "title": "Integrations cap expansion",
+      "description": "Reviewers ask for more connectors.",
+      "sourceIds": [
+        "BA-S4"
+      ]
+    },
+    {
+      "title": "Pricing needs clarity",
+      "description": "Plan differences are hard to scan.",
+      "sourceIds": [
+        "PA-S1"
+      ]
+    }
+  ],
+  "topOpportunities": [
+    {
+      "title": "Own 'live in a day'",
+      "description": "Make it the headline and prove it.",
+      "recommendationIds": [
+        "BA-R1",
+        "SEO-R1"
+      ]
+    },
+    {
+      "title": "Capture comparison demand",
+      "description": "Publish honest comparison pages.",
+      "recommendationIds": [
+        "CR-R1"
+      ]
+    },
+    {
+      "title": "Clarify pricing",
+      "description": "Table, recommended plan, FAQ.",
+      "recommendationIds": [
+        "PA-R1"
+      ]
+    },
+    {
+      "title": "Assisted replies",
+      "description": "Human-approved AI drafts.",
+      "recommendationIds": [
+        "BA-R3",
+        "PA-R2"
+      ]
+    },
+    {
+      "title": "Unblock mid-market",
+      "description": "Ship key integrations.",
+      "recommendationIds": [
+        "BA-R2"
+      ]
+    }
+  ],
+  "criticalWeaknesses": [
+    {
+      "title": "Few integrations",
+      "description": "Blocks larger teams.",
+      "sourceIds": [
+        "BA-S4"
+      ]
+    },
+    {
+      "title": "Search presence is weak on category terms",
+      "description": "Title and content do not name the category.",
+      "sourceIds": [
+        "SEO-S1"
+      ]
+    }
+  ],
+  "nextActions": [
+    "Rewrite homepage title and hero",
+    "Start the first comparison page",
+    "Redesign the pricing table",
+    "Instrument trial activation"
+  ],
+  "conflicts": [
+    {
+      "topic": "How simple should NovaDesk stay?",
+      "description": "Integration demand pulls toward complexity while positioning relies on simplicity.",
+      "resolution": "Add integrations as optional one-click connectors, outside the default setup."
+    }
+  ],
+  "limitations": [
+    "This is a fictional demonstration report."
+  ],
+  "roadmap": {
+    "day30": [],
+    "day60": [],
+    "day90": []
+  }
+}

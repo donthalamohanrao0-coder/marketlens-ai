@@ -1,0 +1,380 @@
+{
+  "schemaVersion": "1.0",
+  "reportId": "demo-novadesk",
+  "agentName": "seo-analyst",
+  "businessName": "NovaDesk",
+  "website": "https://novadesk.example.com/",
+  "researchDate": "2026-12-01T09:00:00.000Z",
+  "status": "completed",
+  "sources": [
+    {
+      "id": "SEO-S1",
+      "title": "NovaDesk homepage",
+      "url": "https://novadesk.example.com/",
+      "publisher": "novadesk.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "official website (fictional)",
+      "summary": "Homepage title, headings and content."
+    },
+    {
+      "id": "SEO-S2",
+      "title": "NovaDesk blog",
+      "url": "https://novadesk.example.com/blog",
+      "publisher": "novadesk.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "official website (fictional)",
+      "summary": "Blog index with a handful of older posts."
+    }
+  ],
+  "findings": [
+    {
+      "id": "SEO-F1",
+      "title": "Homepage title is brand only",
+      "description": "The title does not describe the product category.",
+      "classification": "Verified fact",
+      "confidence": "High",
+      "sourceIds": [
+        "SEO-S1"
+      ]
+    },
+    {
+      "id": "SEO-F2",
+      "title": "Blog cadence has stalled",
+      "description": "The blog shows few posts and no comparison content.",
+      "classification": "Verified fact",
+      "confidence": "High",
+      "sourceIds": [
+        "SEO-S2"
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "SEO-R1",
+      "title": "Rewrite homepage title and description",
+      "description": "Use category language in title, description and H1.",
+      "rationale": "Search snippets do not say what NovaDesk does.",
+      "problem": "Search snippets do not say what NovaDesk does.",
+      "category": "website",
+      "priority": "High",
+      "impact": "Medium",
+      "effort": "Low",
+      "steps": [
+        "Draft variants",
+        "Publish",
+        "Review in search console after four weeks"
+      ],
+      "owner": "Marketing Lead",
+      "horizon": 30,
+      "successMeasure": "Homepage click-through rate",
+      "dependencies": [],
+      "sourceIds": [
+        "SEO-S1"
+      ]
+    },
+    {
+      "id": "SEO-R2",
+      "title": "Build a shared-inbox content cluster",
+      "description": "One pillar guide plus supporting articles.",
+      "rationale": "No content answers evaluation-stage searches.",
+      "problem": "No content answers evaluation-stage searches.",
+      "category": "marketing",
+      "priority": "Medium",
+      "impact": "High",
+      "effort": "Medium",
+      "steps": [
+        "Outline cluster",
+        "Publish pillar",
+        "Add internal links"
+      ],
+      "owner": "Content Marketer",
+      "horizon": 60,
+      "successMeasure": "Organic trial signups",
+      "dependencies": [
+        "SEO-R1"
+      ],
+      "sourceIds": [
+        "SEO-S2"
+      ]
+    }
+  ],
+  "limitations": [
+    "Demo report — fictional sample data. Nothing here was researched.",
+    "No rankings, traffic, backlinks or performance scores are reported."
+  ],
+  "data": {
+    "checks": [
+      {
+        "id": "SEO-C1",
+        "category": "Metadata",
+        "name": "Descriptive page title",
+        "status": "failed",
+        "note": "Title is the brand name only.",
+        "sourceIds": [
+          "SEO-S1"
+        ]
+      },
+      {
+        "id": "SEO-C2",
+        "category": "Metadata",
+        "name": "Meta description",
+        "status": "failed",
+        "note": "No description observed.",
+        "sourceIds": [
+          "SEO-S1"
+        ]
+      },
+      {
+        "id": "SEO-C3",
+        "category": "Structure",
+        "name": "Single clear H1",
+        "status": "passed",
+        "note": "One H1 present.",
+        "sourceIds": [
+          "SEO-S1"
+        ]
+      },
+      {
+        "id": "SEO-C4",
+        "category": "Structure",
+        "name": "Logical subheadings",
+        "status": "passed",
+        "note": "Sections use subheadings.",
+        "sourceIds": [
+          "SEO-S1"
+        ]
+      },
+      {
+        "id": "SEO-C5",
+        "category": "URLs",
+        "name": "Readable URL structure",
+        "status": "passed",
+        "note": "Short descriptive paths.",
+        "sourceIds": [
+          "SEO-S1"
+        ]
+      },
+      {
+        "id": "SEO-C6",
+        "category": "Content",
+        "name": "Depth on key pages",
+        "status": "failed",
+        "note": "Product page is thin.",
+        "sourceIds": [
+          "SEO-S1"
+        ]
+      },
+      {
+        "id": "SEO-C7",
+        "category": "Crawling",
+        "name": "XML sitemap available",
+        "status": "passed",
+        "note": "Sample sitemap found.",
+        "sourceIds": [
+          "SEO-S1"
+        ]
+      },
+      {
+        "id": "SEO-C8",
+        "category": "Crawling",
+        "name": "robots.txt available",
+        "status": "passed",
+        "note": "Sample file found.",
+        "sourceIds": [
+          "SEO-S1"
+        ]
+      },
+      {
+        "id": "SEO-C9",
+        "category": "Accessibility",
+        "name": "Image alternative text",
+        "status": "not_assessed",
+        "note": "Raw HTML was not available.",
+        "sourceIds": []
+      },
+      {
+        "id": "SEO-C10",
+        "category": "Structured data",
+        "name": "Schema markup",
+        "status": "not_assessed",
+        "note": "Cannot be verified from converted page text.",
+        "sourceIds": []
+      },
+      {
+        "id": "SEO-C11",
+        "category": "Performance",
+        "name": "Core Web Vitals",
+        "status": "not_assessed",
+        "note": "Requires a measurement tool.",
+        "sourceIds": []
+      }
+    ],
+    "issues": [
+      {
+        "id": "SEO-I1",
+        "title": "Title does not describe the product",
+        "description": "The homepage title is only the brand name.",
+        "evidence": "Observed title: 'NovaDesk'.",
+        "severity": "High",
+        "businessImpact": "Lower relevance and click-through for category searches.",
+        "solution": "Include 'help desk' and 'shared inbox' in the title.",
+        "effort": "Low",
+        "sourceUrl": "https://novadesk.example.com/"
+      },
+      {
+        "id": "SEO-I2",
+        "title": "Meta description missing",
+        "description": "No description was observed.",
+        "evidence": "Sample homepage has no description text.",
+        "severity": "Medium",
+        "businessImpact": "Search engines choose their own snippet.",
+        "solution": "Write a 150-character description with the setup promise.",
+        "effort": "Low",
+        "sourceUrl": "https://novadesk.example.com/"
+      },
+      {
+        "id": "SEO-I3",
+        "title": "Product page is thin",
+        "description": "Feature descriptions are one line each.",
+        "evidence": "Sample product page content.",
+        "severity": "Medium",
+        "businessImpact": "Fewer matching queries and weaker persuasion.",
+        "solution": "Add a section per module with examples.",
+        "effort": "Medium",
+        "sourceUrl": "https://novadesk.example.com/product"
+      },
+      {
+        "id": "SEO-I4",
+        "title": "No comparison or alternative pages",
+        "description": "Evaluation-stage searches have no landing page.",
+        "evidence": "Sample blog and navigation.",
+        "severity": "High",
+        "businessImpact": "Competitors capture comparison traffic.",
+        "solution": "Publish comparison pages.",
+        "effort": "Medium",
+        "sourceUrl": "https://novadesk.example.com/blog"
+      },
+      {
+        "id": "SEO-I5",
+        "title": "Blog posts lack internal links",
+        "description": "Posts do not link to product pages.",
+        "evidence": "Sample blog posts.",
+        "severity": "Low",
+        "businessImpact": "Weaker journey from content to trial.",
+        "solution": "Add contextual links.",
+        "effort": "Low",
+        "sourceUrl": "https://novadesk.example.com/blog"
+      }
+    ],
+    "keywords": [
+      {
+        "keyword": "shared inbox software",
+        "intent": "Commercial",
+        "rationale": "Matches the product category and audience. No search volume is claimed.",
+        "priority": "High"
+      },
+      {
+        "keyword": "help desk for small teams",
+        "intent": "Commercial",
+        "rationale": "Matches the product category and audience. No search volume is claimed.",
+        "priority": "High"
+      },
+      {
+        "keyword": "customer support software for SaaS",
+        "intent": "Commercial",
+        "rationale": "Matches the product category and audience. No search volume is claimed.",
+        "priority": "High"
+      },
+      {
+        "keyword": "shared mailbox alternative",
+        "intent": "Commercial",
+        "rationale": "Matches the product category and audience. No search volume is claimed.",
+        "priority": "High"
+      },
+      {
+        "keyword": "how to manage support email as a team",
+        "intent": "Informational",
+        "rationale": "Matches the product category and audience. No search volume is claimed.",
+        "priority": "Medium"
+      },
+      {
+        "keyword": "knowledge base software",
+        "intent": "Commercial",
+        "rationale": "Matches the product category and audience. No search volume is claimed.",
+        "priority": "Medium"
+      },
+      {
+        "keyword": "first response time best practices",
+        "intent": "Informational",
+        "rationale": "Matches the product category and audience. No search volume is claimed.",
+        "priority": "Medium"
+      }
+    ],
+    "contentGaps": [
+      "Comparison pages",
+      "Migration guides",
+      "Use-case pages for agencies"
+    ],
+    "blogTopics": [
+      {
+        "title": "Shared inbox vs help desk: when to switch",
+        "targetKeyword": "shared mailbox alternative",
+        "intent": "Informational"
+      },
+      {
+        "title": "A support setup you can finish in one day",
+        "targetKeyword": "help desk for small teams",
+        "intent": "Informational"
+      },
+      {
+        "title": "Measuring first response time without a data team",
+        "targetKeyword": "first response time best practices",
+        "intent": "Informational"
+      },
+      {
+        "title": "Writing help articles that cut repeat tickets",
+        "targetKeyword": "knowledge base software",
+        "intent": "Informational"
+      }
+    ],
+    "suggestedTitle": "NovaDesk — Shared Inbox & Help Desk for Small SaaS Teams",
+    "suggestedMetaDescription": "Give your team one place to answer customers. Shared inbox, knowledge base and chat, set up in a day.",
+    "contentStructure": [
+      "Outcome-led hero",
+      "Problem with shared email",
+      "Three product modules",
+      "Setup in one day",
+      "Proof from customers",
+      "Pricing summary",
+      "FAQ"
+    ],
+    "plan": [
+      {
+        "period": "Week 1",
+        "actions": [
+          "Fix title, description and H1"
+        ]
+      },
+      {
+        "period": "Week 2",
+        "actions": [
+          "Expand the product page",
+          "Add internal links"
+        ]
+      },
+      {
+        "period": "Week 3",
+        "actions": [
+          "Publish first comparison page"
+        ]
+      },
+      {
+        "period": "Week 4",
+        "actions": [
+          "Publish pillar guide",
+          "Set up measurement"
+        ]
+      }
+    ]
+  }
+}

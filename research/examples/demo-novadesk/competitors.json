@@ -1,0 +1,439 @@
+{
+  "schemaVersion": "1.0",
+  "reportId": "demo-novadesk",
+  "agentName": "competitor-researcher",
+  "businessName": "NovaDesk",
+  "website": "https://novadesk.example.com/",
+  "researchDate": "2026-12-01T09:00:00.000Z",
+  "status": "completed",
+  "sources": [
+    {
+      "id": "CR-S1",
+      "title": "HelpHarbor website",
+      "url": "https://helpharbor.example.com/",
+      "publisher": "helpharbor.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "official website (fictional)",
+      "summary": "Fictional product and pricing information for HelpHarbor."
+    },
+    {
+      "id": "CR-S2",
+      "title": "TicketLoom website",
+      "url": "https://ticketloom.example.com/",
+      "publisher": "ticketloom.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "official website (fictional)",
+      "summary": "Fictional product and pricing information for TicketLoom."
+    },
+    {
+      "id": "CR-S3",
+      "title": "ReplyNest website",
+      "url": "https://replynest.example.com/",
+      "publisher": "replynest.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "official website (fictional)",
+      "summary": "Fictional product and pricing information for ReplyNest."
+    },
+    {
+      "id": "CR-S4",
+      "title": "ChatAnchor website",
+      "url": "https://chatanchor.example.com/",
+      "publisher": "chatanchor.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "official website (fictional)",
+      "summary": "Fictional product and pricing information for ChatAnchor."
+    },
+    {
+      "id": "CR-S5",
+      "title": "InboxOrchard website",
+      "url": "https://inboxorchard.example.com/",
+      "publisher": "inboxorchard.example.com",
+      "accessDate": "2026-12-01",
+      "sourceType": "official website (fictional)",
+      "summary": "Fictional product and pricing information for InboxOrchard."
+    }
+  ],
+  "findings": [
+    {
+      "id": "CR-F1",
+      "title": "Rivals lead with AI",
+      "description": "Three of five sample competitors advertise AI reply drafting.",
+      "classification": "Verified fact",
+      "confidence": "High",
+      "sourceIds": [
+        "CR-S1",
+        "CR-S2",
+        "CR-S4"
+      ]
+    },
+    {
+      "id": "CR-F2",
+      "title": "Simplicity is underclaimed",
+      "description": "No sample competitor makes a time-to-setup promise.",
+      "classification": "Analytical inference",
+      "confidence": "Medium",
+      "sourceIds": [
+        "CR-S1",
+        "CR-S3"
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "CR-R1",
+      "title": "Publish honest comparison pages",
+      "description": "Create comparison pages for the three direct rivals.",
+      "rationale": "Buyers comparing tools find no NovaDesk point of view.",
+      "problem": "Buyers comparing tools find no NovaDesk point of view.",
+      "category": "marketing",
+      "priority": "High",
+      "impact": "High",
+      "effort": "Medium",
+      "steps": [
+        "Collect public facts",
+        "Write side-by-side pages",
+        "Review quarterly"
+      ],
+      "owner": "Content Marketer",
+      "horizon": 30,
+      "successMeasure": "Trial signups from comparison pages",
+      "dependencies": [],
+      "sourceIds": [
+        "CR-S1",
+        "CR-S2",
+        "CR-S3"
+      ]
+    },
+    {
+      "id": "CR-R2",
+      "title": "Own the agency segment",
+      "description": "Offer multi-client workspaces and partner terms.",
+      "rationale": "Agencies are poorly served by per-inbox limits.",
+      "problem": "Agencies are poorly served by per-inbox limits.",
+      "category": "sales",
+      "priority": "Medium",
+      "impact": "Medium",
+      "effort": "Medium",
+      "steps": [
+        "Interview five agencies",
+        "Define workspace model",
+        "Launch partner page"
+      ],
+      "owner": "Partnerships",
+      "horizon": 90,
+      "successMeasure": "Active agency partners",
+      "dependencies": [],
+      "sourceIds": []
+    }
+  ],
+  "limitations": [
+    "Demo report — fictional sample data. Nothing here was researched.",
+    "Market share, revenue and traffic are intentionally not estimated."
+  ],
+  "data": {
+    "competitors": [
+      {
+        "name": "HelpHarbor",
+        "website": "https://helpharbor.example.com/",
+        "type": "direct",
+        "description": "Broad help desk for growing support teams.",
+        "targetCustomers": "Small and mid-size service teams",
+        "coreOffering": "Ticketing suite",
+        "keyFeatures": [
+          "Ticketing",
+          "Automation",
+          "AI drafts"
+        ],
+        "pricingSummary": "From $29 per user per month, billed annually",
+        "positioning": "Broad help desk for growing support teams.",
+        "differentiators": [
+          "Deep automation"
+        ],
+        "strengths": [
+          "Deep automation",
+          "Many integrations"
+        ],
+        "weaknesses": [
+          "Longer setup",
+          "Busy interface"
+        ],
+        "customerFeedback": [],
+        "sourceIds": [
+          "CR-S1"
+        ]
+      },
+      {
+        "name": "TicketLoom",
+        "website": "https://ticketloom.example.com/",
+        "type": "direct",
+        "description": "Workflow-heavy ticketing for operations teams.",
+        "targetCustomers": "Small and mid-size service teams",
+        "coreOffering": "Ticketing and workflows",
+        "keyFeatures": [
+          "Workflows",
+          "SLA rules",
+          "Reporting"
+        ],
+        "pricingSummary": "From $39 per user per month, billed annually",
+        "positioning": "Workflow-heavy ticketing for operations teams.",
+        "differentiators": [
+          "Strong reporting"
+        ],
+        "strengths": [
+          "Strong reporting"
+        ],
+        "weaknesses": [
+          "Higher entry price"
+        ],
+        "customerFeedback": [],
+        "sourceIds": [
+          "CR-S2"
+        ]
+      },
+      {
+        "name": "ReplyNest",
+        "website": "https://replynest.example.com/",
+        "type": "direct",
+        "description": "Lightweight shared inbox.",
+        "targetCustomers": "Small and mid-size service teams",
+        "coreOffering": "Shared inbox",
+        "keyFeatures": [
+          "Shared inbox",
+          "Tags"
+        ],
+        "pricingSummary": "From $15 per user per month, billed annually",
+        "positioning": "Lightweight shared inbox.",
+        "differentiators": [
+          "Low price"
+        ],
+        "strengths": [
+          "Low price",
+          "Very simple"
+        ],
+        "weaknesses": [
+          "No knowledge base"
+        ],
+        "customerFeedback": [],
+        "sourceIds": [
+          "CR-S3"
+        ]
+      },
+      {
+        "name": "ChatAnchor",
+        "website": "https://chatanchor.example.com/",
+        "type": "indirect",
+        "description": "Chat-first engagement tool.",
+        "targetCustomers": "Small and mid-size service teams",
+        "coreOffering": "Website chat and bots",
+        "keyFeatures": [
+          "Live chat",
+          "Bots"
+        ],
+        "pricingSummary": "Flat $99 per account per month",
+        "positioning": "Chat-first engagement tool.",
+        "differentiators": [
+          "Excellent chat"
+        ],
+        "strengths": [
+          "Excellent chat"
+        ],
+        "weaknesses": [
+          "Weak email handling"
+        ],
+        "customerFeedback": [],
+        "sourceIds": [
+          "CR-S4"
+        ]
+      },
+      {
+        "name": "InboxOrchard",
+        "website": "https://inboxorchard.example.com/",
+        "type": "indirect",
+        "description": "Team email client with assignment.",
+        "targetCustomers": "Small and mid-size service teams",
+        "coreOffering": "Team email",
+        "keyFeatures": [
+          "Shared labels",
+          "Assignments"
+        ],
+        "pricingSummary": null,
+        "positioning": "Team email client with assignment.",
+        "differentiators": [
+          "Familiar email feel"
+        ],
+        "strengths": [
+          "Familiar email feel"
+        ],
+        "weaknesses": [
+          "No ticket metrics"
+        ],
+        "customerFeedback": [],
+        "sourceIds": [
+          "CR-S5"
+        ]
+      }
+    ],
+    "featureMatrix": {
+      "features": [
+        "Shared inbox",
+        "Knowledge base",
+        "Live chat",
+        "AI reply drafts",
+        "CRM integrations",
+        "Advanced reporting"
+      ],
+      "rows": [
+        {
+          "company": "NovaDesk",
+          "isTarget": true,
+          "values": {
+            "Shared inbox": "yes",
+            "Knowledge base": "yes",
+            "Live chat": "yes",
+            "AI reply drafts": "no",
+            "CRM integrations": "partial",
+            "Advanced reporting": "partial"
+          }
+        },
+        {
+          "company": "HelpHarbor",
+          "isTarget": false,
+          "values": {
+            "Shared inbox": "yes",
+            "Knowledge base": "yes",
+            "Live chat": "yes",
+            "AI reply drafts": "yes",
+            "CRM integrations": "yes",
+            "Advanced reporting": "partial"
+          }
+        },
+        {
+          "company": "TicketLoom",
+          "isTarget": false,
+          "values": {
+            "Shared inbox": "yes",
+            "Knowledge base": "yes",
+            "Live chat": "partial",
+            "AI reply drafts": "yes",
+            "CRM integrations": "yes",
+            "Advanced reporting": "yes"
+          }
+        },
+        {
+          "company": "ReplyNest",
+          "isTarget": false,
+          "values": {
+            "Shared inbox": "yes",
+            "Knowledge base": "no",
+            "Live chat": "no",
+            "AI reply drafts": "no",
+            "CRM integrations": "partial",
+            "Advanced reporting": "no"
+          }
+        },
+        {
+          "company": "ChatAnchor",
+          "isTarget": false,
+          "values": {
+            "Shared inbox": "partial",
+            "Knowledge base": "no",
+            "Live chat": "yes",
+            "AI reply drafts": "yes",
+            "CRM integrations": "no",
+            "Advanced reporting": "partial"
+          }
+        },
+        {
+          "company": "InboxOrchard",
+          "isTarget": false,
+          "values": {
+            "Shared inbox": "yes",
+            "Knowledge base": "no",
+            "Live chat": "no",
+            "AI reply drafts": "unknown",
+            "CRM integrations": "partial",
+            "Advanced reporting": "no"
+          }
+        }
+      ]
+    },
+    "advantages": [
+      "Faster setup than full suites",
+      "Includes a knowledge base that the cheapest rival lacks"
+    ],
+    "disadvantages": [
+      "No AI drafting yet",
+      "Fewer CRM integrations"
+    ],
+    "underservedSegments": [
+      "Agencies supporting several clients",
+      "Founder-led support teams"
+    ],
+    "marketGaps": [
+      {
+        "title": "Simple tool with AI included",
+        "description": "AI drafting tends to come with heavier suites.",
+        "sourceIds": [
+          "CR-S1",
+          "CR-S2"
+        ]
+      }
+    ],
+    "differentiationOpportunities": [
+      "Time-to-value guarantee",
+      "Human-approved AI drafts at no per-resolution fee"
+    ],
+    "positioningRecommendations": [
+      "Position as the help desk a small team finishes setting up."
+    ],
+    "positioning": {
+      "xAxis": "Ease of setup",
+      "yAxis": "Feature breadth",
+      "rubric": "Analyst judgement on a 1–5 scale from public feature pages. Setup: 5 = self-serve in a day, 1 = needs consultants. Breadth: count of the six matrix features (1 = one or fewer, 5 = five or more). Qualitative, not measured.",
+      "points": [
+        {
+          "company": "NovaDesk",
+          "x": 5,
+          "y": 3,
+          "rationale": "Rubric applied to the sample feature matrix.",
+          "isTarget": true
+        },
+        {
+          "company": "HelpHarbor",
+          "x": 3,
+          "y": 5,
+          "rationale": "Rubric applied to the sample feature matrix.",
+          "isTarget": false
+        },
+        {
+          "company": "TicketLoom",
+          "x": 2,
+          "y": 5,
+          "rationale": "Rubric applied to the sample feature matrix.",
+          "isTarget": false
+        },
+        {
+          "company": "ReplyNest",
+          "x": 5,
+          "y": 1,
+          "rationale": "Rubric applied to the sample feature matrix.",
+          "isTarget": false
+        },
+        {
+          "company": "ChatAnchor",
+          "x": 4,
+          "y": 2,
+          "rationale": "Rubric applied to the sample feature matrix.",
+          "isTarget": false
+        },
+        {
+          "company": "InboxOrchard",
+          "x": 4,
+          "y": 1,
+          "rationale": "Rubric applied to the sample feature matrix.",
+          "isTarget": false
+        }
+      ]
+    }
+  }
+}
